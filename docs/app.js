@@ -1,4 +1,4 @@
-import { extractPdf, extractDocx, textToParas } from './extract.js?v=c816a0f7';
+import { extractPdf, extractDocx, textToParas } from './extract.js?v=6b75caf7';
 import {
   loadModel,
   units,
@@ -12,9 +12,9 @@ import {
   yerler,
   bucket,
   STY,
-} from './engine.js?v=c816a0f7';
-import { DILLER, L, dil, setDil, yuv } from './dil.js?v=c816a0f7';
-import { olcum } from './olcum.js?v=c816a0f7';
+} from './engine.js?v=6b75caf7';
+import { DILLER, L, dil, setDil, yuv } from './dil.js?v=6b75caf7';
+import { olcum } from './olcum.js?v=6b75caf7';
 document.getElementById('boot')?.remove();
 const $ = (i) => document.getElementById(i),
   el = (t, a = {}, ...c) => {
@@ -202,12 +202,13 @@ const sina = (X, gpu) => {
     : [];
   return [o, f.length ? f.reduce((a, b) => a + b, 0) / f.length : 0];
 };
-// With a graphics card (WebGPU) the maths runs there. An emulated card, or one slower than the processor, is not used. After one failure this version stays on the processor. ?islemci turns the card off, ?ekrankarti forces any card (for testing only).
-const zorla = q.has('ekrankarti');
+// With a graphics card (WebGPU) the maths runs there. An emulated card, or one slower than the processor, is not used. After one failure this build of the page stays on the processor, the next build tries the card again. ?islemci turns the card off, ?ekrankarti forces any card (for testing only).
+const yapi = new URL(import.meta.url).search || 'dev', // ?v=..., added by version.mjs
+  zorla = q.has('ekrankarti');
 let gpuYok = q.has('islemci');
 const gpuBirak = () => {
   gpuYok = true;
-  if (!zorla) store.set('kartsiz', M.version);
+  if (!zorla) store.set('kartsiz', yapi);
 };
 async function gpuVar() {
   if (kartCoktu) {
@@ -219,7 +220,7 @@ async function gpuVar() {
     !navigator.gpu ||
     !WebAssembly.Suspending ||
     !M.nn.testler ||
-    (!zorla && store.get('kartsiz') === M.version)
+    (!zorla && store.get('kartsiz') === yapi)
   )
     return false;
   try {
@@ -279,7 +280,7 @@ function neural(tell) {
         no(e);
       };
       try {
-        wk = new Worker(new URL(gpu ? 'lib/worker-gpu.js?v=c816a0f7' : 'lib/worker.js?v=c816a0f7', location), { type: 'module' });
+        wk = new Worker(new URL(gpu ? 'lib/worker-gpu.js?v=6b75caf7' : 'lib/worker.js?v=6b75caf7', location), { type: 'module' });
       } catch (e) {
         return drop(e);
       }
@@ -1754,7 +1755,7 @@ let boot = null;
 const booted = () =>
   (boot ??= (async () => {
     try {
-      const r = await fetch('model.json?v=c816a0f7');
+      const r = await fetch('model.json?v=6b75caf7');
       if (!r.ok) throw new Error('HTTP ' + r.status);
       M = loadModel(await r.json());
       mstat();

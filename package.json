@@ -1,6 +1,6 @@
 {
   "name": "local-ai-detector",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "Finds AI-written passages in English, Turkish and German academic text, entirely in the browser.",
   "license": "MIT",

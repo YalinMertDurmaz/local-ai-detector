@@ -202,12 +202,13 @@ const sina = (X, gpu) => {
     : [];
   return [o, f.length ? f.reduce((a, b) => a + b, 0) / f.length : 0];
 };
-// With a graphics card (WebGPU) the maths runs there. An emulated card, or one slower than the processor, is not used. After one failure this version stays on the processor. ?islemci turns the card off, ?ekrankarti forces any card (for testing only).
-const zorla = q.has('ekrankarti');
+// With a graphics card (WebGPU) the maths runs there. An emulated card, or one slower than the processor, is not used. After one failure this build of the page stays on the processor, the next build tries the card again. ?islemci turns the card off, ?ekrankarti forces any card (for testing only).
+const yapi = new URL(import.meta.url).search || 'dev', // ?v=..., added by version.mjs
+  zorla = q.has('ekrankarti');
 let gpuYok = q.has('islemci');
 const gpuBirak = () => {
   gpuYok = true;
-  if (!zorla) store.set('kartsiz', M.version);
+  if (!zorla) store.set('kartsiz', yapi);
 };
 async function gpuVar() {
   if (kartCoktu) {
@@ -219,7 +220,7 @@ async function gpuVar() {
     !navigator.gpu ||
     !WebAssembly.Suspending ||
     !M.nn.testler ||
-    (!zorla && store.get('kartsiz') === M.version)
+    (!zorla && store.get('kartsiz') === yapi)
   )
     return false;
   try {
