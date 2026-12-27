@@ -81,4 +81,4 @@ npm test         # dosya okuma ve arayüz testleri, Google Chrome gerekir
 
 Kod [MIT lisansıyla](LICENSE) açıktır. Modelin ve kütüphanelerin kendi lisansları [THIRD_PARTY.md](THIRD_PARTY.md) dosyasındadır. Eğitim metinleri depoda yoktur. [DATA.md](DATA.md) kaynakları listeler. Bir bölümü yalnız akademik ya da ticari olmayan kullanıma açıktır, eğitilen katmanları ticari bir üründe kullanacaksan bu önemlidir.
 
-[Yalın Mert Durmaz](https://github.com/YalinMertDurmaz) tarafından Claude (Anthropic) ile yapıldı.
+[Yalın Mert Durmaz](https://github.com/YalinMertDurmaz) tarafından yapıldı.

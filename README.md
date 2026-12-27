@@ -83,4 +83,4 @@ Reports of wrong results help most when they say the language, the kind of text 
 
 The code is under the [MIT licence](LICENSE). The model and the libraries have their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md). The training texts are not included. [DATA.md](DATA.md) lists them, and some are for academic or non-commercial use only, which matters if you want to use the trained layers commercially.
 
-Built by [Yalın Mert Durmaz](https://github.com/YalinMertDurmaz) with Claude (Anthropic).
+Built by [Yalın Mert Durmaz](https://github.com/YalinMertDurmaz).
