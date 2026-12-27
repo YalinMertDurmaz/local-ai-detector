@@ -1,5 +1,5 @@
 // Texts of the "Accuracy" tab in three languages. All numbers come from model.json (report), written by train/final.py.
-import { L, dil, yuv } from './dil.js?v=c0ec286a';
+import { L, dil, yuv } from './dil.js?v=c816a0f7';
 const nf = (x) => x.toLocaleString(L.loc, { maximumFractionDigits: 1 }),
   p = (x) => (x == null ? L.yok : L.pct(nf(yuv(x)))),
   n = (x) => x.toLocaleString(L.loc),

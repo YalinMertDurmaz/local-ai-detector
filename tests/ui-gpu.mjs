@@ -22,6 +22,17 @@ const run = (ad, o, f) =>
       await p.context().close();
     }
   });
+await test('self-test: every text is in the form that the page sends to the network, and every sentence has a score', async () => {
+  const p = await open(s.url, { fake: { kind } });
+  const r = await p.evaluate(async () => {
+    const src = document.querySelector('script[type=module]').src,
+      E = await import(src.replace('app.js', 'engine.js')),
+      M = await (await fetch('model.json')).json();
+    return M.nn.testler.map((t) => [E.norm(t.text) === t.text, E.spans(t.text).length === t.c.length]);
+  });
+  ok(r.length >= 10 && r.flat().every(Boolean), JSON.stringify(r));
+  await p.context().close();
+});
 await run('no card: processor', { fake: { kind } }, async (p) => {
   const S = await git(p);
   is([S.fail, await acilan(p)], [false, ['işlemci']]);

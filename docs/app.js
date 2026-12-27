@@ -1,4 +1,4 @@
-import { extractPdf, extractDocx, textToParas } from './extract.js?v=c0ec286a';
+import { extractPdf, extractDocx, textToParas } from './extract.js?v=c816a0f7';
 import {
   loadModel,
   units,
@@ -12,9 +12,9 @@ import {
   yerler,
   bucket,
   STY,
-} from './engine.js?v=c0ec286a';
-import { DILLER, L, dil, setDil, yuv } from './dil.js?v=c0ec286a';
-import { olcum } from './olcum.js?v=c0ec286a';
+} from './engine.js?v=c816a0f7';
+import { DILLER, L, dil, setDil, yuv } from './dil.js?v=c816a0f7';
+import { olcum } from './olcum.js?v=c816a0f7';
 document.getElementById('boot')?.remove();
 const $ = (i) => document.getElementById(i),
   el = (t, a = {}, ...c) => {
@@ -279,7 +279,7 @@ function neural(tell) {
         no(e);
       };
       try {
-        wk = new Worker(new URL(gpu ? 'lib/worker-gpu.js?v=c0ec286a' : 'lib/worker.js?v=c0ec286a', location), { type: 'module' });
+        wk = new Worker(new URL(gpu ? 'lib/worker-gpu.js?v=c816a0f7' : 'lib/worker.js?v=c816a0f7', location), { type: 'module' });
       } catch (e) {
         return drop(e);
       }
@@ -1754,7 +1754,7 @@ let boot = null;
 const booted = () =>
   (boot ??= (async () => {
     try {
-      const r = await fetch('model.json?v=c0ec286a');
+      const r = await fetch('model.json?v=c816a0f7');
       if (!r.ok) throw new Error('HTTP ' + r.status);
       M = loadModel(await r.json());
       mstat();
