@@ -2,7 +2,9 @@
 
 The two small layers in `model.json` were trained on 30,233 paragraphs: 16,546 written by humans and 13,687 written by AI. **The texts themselves are not in this repository**, because many of them belong to their authors and publishers. This page lists where they come from, so that you can check the choice or rebuild the set.
 
-The human texts date from before ChatGPT (November 2022). Where a source gives no date, the latest year mentioned in the text was used to check this. The licence column repeats what each source stated in December 2026.
+The human texts date from before ChatGPT (November 2022), with one exception: the 290 paragraphs from Turkish Wikipedia come from its version of November 2023, so some of them may contain machine-translated or AI-written text. Most sources give a date. Articles without one were dated by the latest year they mention. For 2,808 paragraphs there is no date at all: the human texts in DetectRL-X, slopbench, `acmc/multi_domain_ai_human_text` and `aycabostancioglu/Arabic-English-Turkish-AI-Human-Text`, and those from the newspaper taz. The latest past year mentioned in them is 2022.
+
+The licence column repeats what each source stated in December 2026.
 
 > **Before commercial use:** the code is under the MIT licence, but some of the training texts are only for academic or non-commercial use. If you want to use the trained layers in a commercial product, check these terms first or retrain without those sources.
 
@@ -45,7 +47,10 @@ The human texts date from before ChatGPT (November 2022). Where a source gives n
 | Source | What it is used for here | Licence |
 |---|---|---|
 | Other articles from the DergiPark, PeerRead and German Commons collections above | 319 full articles from the time before ChatGPT, read from start to finish, to count false alarms | as above |
+| [google/wiki40b](https://huggingface.co/datasets/google/wiki40b) | 290 paragraphs from Turkish Wikipedia as it was around 2020, to count false alarms on text from before ChatGPT | not stated; Wikipedia text is CC BY-SA |
 | [HanxiGuo/LensCT_Dataset](https://huggingface.co/datasets/HanxiGuo/LensCT_Dataset) | English essays and peer reviews by the newest models | CC BY-SA 4.0 |
 | [wasitaigeneratedcom/ai-detector-benchmark-2026-09](https://huggingface.co/datasets/wasitaigeneratedcom/ai-detector-benchmark-2026-09) | English and German texts with the published verdicts of GPTZero, Pangram and ZeroGPT | per text; verdicts CC BY 4.0 |
+
+[train/articles.csv](train/articles.csv) lists the 319 articles and the 566 other documents behind the false-alarm figures in the README, with the number of paragraphs and marks in each. All of them are from before ChatGPT, so every mark there is a mistake of the tool.
 
 For the comparison with GPTZero and ZeroGPT on abstracts, the texts from `ahmadrpratama/ai-text-detection-bias` were left out of training.

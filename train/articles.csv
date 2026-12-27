@@ -1,0 +1,886 @@
+set,language,source,id,year,paragraphs,marked,address
+main,de,OpenAlex,W2242176329,2021 or earlier,22,0,https://openalex.org/W2242176329
+main,de,OpenAlex,W2768009940,2021 or earlier,226,7,https://openalex.org/W2768009940
+main,de,OpenAlex,W2795402601,2021 or earlier,50,1,https://openalex.org/W2795402601
+main,de,OpenAlex,W2806768312,2021 or earlier,27,0,https://openalex.org/W2806768312
+main,de,OpenAlex,W3087857388,2021 or earlier,36,3,https://openalex.org/W3087857388
+main,de,OpenAlex,W3111297825,2021 or earlier,257,1,https://openalex.org/W3111297825
+main,de,OpenAlex,W3157823228,2021 or earlier,23,0,https://openalex.org/W3157823228
+main,de,OpenAlex,W3186739326,2021 or earlier,24,0,https://openalex.org/W3186739326
+main,de,OpenAlex,W3197572647,2021 or earlier,30,1,https://openalex.org/W3197572647
+main,de,OpenAlex,W3207259530,2021 or earlier,27,1,https://openalex.org/W3207259530
+main,de,OpenAlex,W4200007814,2021 or earlier,238,5,https://openalex.org/W4200007814
+main,de,OpenAlex,W4200097265,2021 or earlier,27,2,https://openalex.org/W4200097265
+main,de,OpenAlex,W4205170054,2021 or earlier,28,0,https://openalex.org/W4205170054
+main,de,OpenAlex,W4205260030,2021 or earlier,24,1,https://openalex.org/W4205260030
+main,de,OpenAlex,W4205753899,2021 or earlier,418,3,https://openalex.org/W4205753899
+main,de,OpenAlex,W4206944192,2021 or earlier,207,0,https://openalex.org/W4206944192
+main,de,OpenAlex,W4206993360,2021 or earlier,327,3,https://openalex.org/W4206993360
+main,de,OpenAlex,W4220668974,2021 or earlier,19,1,https://openalex.org/W4220668974
+main,de,OpenAlex,W4220746106,2021 or earlier,15,0,https://openalex.org/W4220746106
+main,de,OpenAlex,W4232662552,2021 or earlier,64,0,https://openalex.org/W4232662552
+main,de,OpenAlex,W4253288241,2021 or earlier,19,1,https://openalex.org/W4253288241
+main,de,OpenAlex,W4283463387,2021 or earlier,144,19,https://openalex.org/W4283463387
+main,de,OpenAlex,W4285656714,2021 or earlier,29,4,https://openalex.org/W4285656714
+main,de,OpenAlex,W4286892341,2021 or earlier,16,3,https://openalex.org/W4286892341
+main,de,OpenAlex,W4288426394,2021 or earlier,68,4,https://openalex.org/W4288426394
+main,de,OpenAlex,W4291960826,2021 or earlier,71,1,https://openalex.org/W4291960826
+main,de,OpenAlex,W4292852415,2021 or earlier,41,0,https://openalex.org/W4292852415
+main,de,OpenAlex,W4298422794,2021 or earlier,14,0,https://openalex.org/W4298422794
+main,de,OpenAlex,W4302344347,2021 or earlier,30,6,https://openalex.org/W4302344347
+main,de,OpenAlex,W4307889440,2021 or earlier,25,0,https://openalex.org/W4307889440
+main,de,OpenAlex,W4309130144,2021 or earlier,18,0,https://openalex.org/W4309130144
+main,de,OpenAlex,W4311440017,2021 or earlier,104,2,https://openalex.org/W4311440017
+main,de,OpenAlex,W4318752865,2021 or earlier,12,0,https://openalex.org/W4318752865
+main,de,OpenAlex,W4322749300,2021 or earlier,112,7,https://openalex.org/W4322749300
+main,de,OpenAlex,W4386045349,2021 or earlier,53,4,https://openalex.org/W4386045349
+main,de,OpenAlex,W4386182585,2021 or earlier,43,0,https://openalex.org/W4386182585
+main,de,OpenAlex,W4387042658,2021 or earlier,227,2,https://openalex.org/W4387042658
+main,de,OpenAlex,W4388272191,2021 or earlier,42,0,https://openalex.org/W4388272191
+main,de,OpenAlex,W4388877005,2021 or earlier,37,0,https://openalex.org/W4388877005
+main,de,OpenAlex,W4399976379,2021 or earlier,89,3,https://openalex.org/W4399976379
+main,en,DergiPark,103592,2015,7,0,https://dergipark.org.tr/tr/download/article-file/103592
+main,en,DergiPark,1114228,2020,22,0,https://dergipark.org.tr/tr/download/article-file/1114228
+main,en,DergiPark,1116053,2020,23,0,https://dergipark.org.tr/tr/download/article-file/1116053
+main,en,DergiPark,1149397,2020,28,0,https://dergipark.org.tr/tr/download/article-file/1149397
+main,en,DergiPark,1155320,2021,61,0,https://dergipark.org.tr/tr/download/article-file/1155320
+main,en,DergiPark,1173466,2020,55,0,https://dergipark.org.tr/tr/download/article-file/1173466
+main,en,DergiPark,1173545,2020,25,0,https://dergipark.org.tr/tr/download/article-file/1173545
+main,en,DergiPark,1178883,2019,23,0,https://dergipark.org.tr/tr/download/article-file/1178883
+main,en,DergiPark,1178890,2019,9,0,https://dergipark.org.tr/tr/download/article-file/1178890
+main,en,DergiPark,118089,2015,47,0,https://dergipark.org.tr/tr/download/article-file/118089
+main,en,DergiPark,1218781,2021,136,1,https://dergipark.org.tr/tr/download/article-file/1218781
+main,en,DergiPark,1244729,2021,46,1,https://dergipark.org.tr/tr/download/article-file/1244729
+main,en,DergiPark,1295359,2020,31,0,https://dergipark.org.tr/tr/download/article-file/1295359
+main,en,DergiPark,1319026,2020,13,1,https://dergipark.org.tr/tr/download/article-file/1319026
+main,en,DergiPark,1321057,2021,198,3,https://dergipark.org.tr/tr/download/article-file/1321057
+main,en,DergiPark,1361798,2020,29,0,https://dergipark.org.tr/tr/download/article-file/1361798
+main,en,DergiPark,1362043,2020,55,0,https://dergipark.org.tr/tr/download/article-file/1362043
+main,en,DergiPark,1369230,2020,13,0,https://dergipark.org.tr/tr/download/article-file/1369230
+main,en,DergiPark,1372545,2020,46,0,https://dergipark.org.tr/tr/download/article-file/1372545
+main,en,DergiPark,140495,2015,15,1,https://dergipark.org.tr/tr/download/article-file/140495
+main,en,DergiPark,140509,2015,7,0,https://dergipark.org.tr/tr/download/article-file/140509
+main,en,DergiPark,141482,2014,23,2,https://dergipark.org.tr/tr/download/article-file/141482
+main,en,DergiPark,141484,2014,18,0,https://dergipark.org.tr/tr/download/article-file/141484
+main,en,DergiPark,1423920,2021,49,0,https://dergipark.org.tr/tr/download/article-file/1423920
+main,en,DergiPark,1430294,2020,31,0,https://dergipark.org.tr/tr/download/article-file/1430294
+main,en,DergiPark,145010,2014,20,0,https://dergipark.org.tr/tr/download/article-file/145010
+main,en,DergiPark,147983,2015,24,0,https://dergipark.org.tr/tr/download/article-file/147983
+main,en,DergiPark,147990,2015,24,0,https://dergipark.org.tr/tr/download/article-file/147990
+main,en,DergiPark,147999,2015,22,0,https://dergipark.org.tr/tr/download/article-file/147999
+main,en,DergiPark,148000,2015,14,0,https://dergipark.org.tr/tr/download/article-file/148000
+main,en,DergiPark,148005,2015,30,0,https://dergipark.org.tr/tr/download/article-file/148005
+main,en,DergiPark,148009,2015,34,0,https://dergipark.org.tr/tr/download/article-file/148009
+main,en,DergiPark,148010,2015,15,0,https://dergipark.org.tr/tr/download/article-file/148010
+main,en,DergiPark,1483037,2021,54,0,https://dergipark.org.tr/tr/download/article-file/1483037
+main,en,DergiPark,1557742,2021,7,0,https://dergipark.org.tr/tr/download/article-file/1557742
+main,en,DergiPark,1590078,2021,82,0,https://dergipark.org.tr/tr/download/article-file/1590078
+main,en,DergiPark,1690579,2021,37,0,https://dergipark.org.tr/tr/download/article-file/1690579
+main,en,DergiPark,1690747,2021,54,0,https://dergipark.org.tr/tr/download/article-file/1690747
+main,en,DergiPark,1732985,2021,12,0,https://dergipark.org.tr/tr/download/article-file/1732985
+main,en,DergiPark,1733205,2021,18,0,https://dergipark.org.tr/tr/download/article-file/1733205
+main,en,DergiPark,1871734,2020,18,0,https://dergipark.org.tr/tr/download/article-file/1871734
+main,en,DergiPark,1871749,2020,6,0,https://dergipark.org.tr/tr/download/article-file/1871749
+main,en,DergiPark,1874092,2021,23,0,https://dergipark.org.tr/tr/download/article-file/1874092
+main,en,DergiPark,1939813,2021,22,0,https://dergipark.org.tr/tr/download/article-file/1939813
+main,en,DergiPark,208117,2015,6,0,https://dergipark.org.tr/tr/download/article-file/208117
+main,en,DergiPark,209483,2016,83,1,https://dergipark.org.tr/tr/download/article-file/209483
+main,en,DergiPark,209484,2016,58,0,https://dergipark.org.tr/tr/download/article-file/209484
+main,en,DergiPark,213968,2012,13,0,https://dergipark.org.tr/tr/download/article-file/213968
+main,en,DergiPark,213980,2012,7,0,https://dergipark.org.tr/tr/download/article-file/213980
+main,en,DergiPark,234588,2016,17,0,https://dergipark.org.tr/tr/download/article-file/234588
+main,en,DergiPark,258558,2016,37,0,https://dergipark.org.tr/tr/download/article-file/258558
+main,en,DergiPark,261778,2016,69,0,https://dergipark.org.tr/tr/download/article-file/261778
+main,en,DergiPark,264032,2016,15,0,https://dergipark.org.tr/tr/download/article-file/264032
+main,en,DergiPark,291833,2017,9,0,https://dergipark.org.tr/tr/download/article-file/291833
+main,en,DergiPark,337123,2017,11,0,https://dergipark.org.tr/tr/download/article-file/337123
+main,en,DergiPark,361761,2017,27,0,https://dergipark.org.tr/tr/download/article-file/361761
+main,en,DergiPark,361778,2017,24,0,https://dergipark.org.tr/tr/download/article-file/361778
+main,en,DergiPark,361787,2017,45,0,https://dergipark.org.tr/tr/download/article-file/361787
+main,en,DergiPark,361803,2017,18,0,https://dergipark.org.tr/tr/download/article-file/361803
+main,en,DergiPark,364529,2017,20,0,https://dergipark.org.tr/tr/download/article-file/364529
+main,en,DergiPark,364553,2017,35,0,https://dergipark.org.tr/tr/download/article-file/364553
+main,en,DergiPark,364562,2017,38,0,https://dergipark.org.tr/tr/download/article-file/364562
+main,en,DergiPark,364567,2017,43,0,https://dergipark.org.tr/tr/download/article-file/364567
+main,en,DergiPark,364571,2017,27,0,https://dergipark.org.tr/tr/download/article-file/364571
+main,en,DergiPark,364629,2017,69,0,https://dergipark.org.tr/tr/download/article-file/364629
+main,en,DergiPark,364636,2017,54,1,https://dergipark.org.tr/tr/download/article-file/364636
+main,en,DergiPark,364642,2017,15,0,https://dergipark.org.tr/tr/download/article-file/364642
+main,en,DergiPark,364663,2017,38,0,https://dergipark.org.tr/tr/download/article-file/364663
+main,en,DergiPark,364665,2017,28,0,https://dergipark.org.tr/tr/download/article-file/364665
+main,en,DergiPark,367713,2017,47,0,https://dergipark.org.tr/tr/download/article-file/367713
+main,en,DergiPark,367721,2017,18,1,https://dergipark.org.tr/tr/download/article-file/367721
+main,en,DergiPark,367725,2017,23,0,https://dergipark.org.tr/tr/download/article-file/367725
+main,en,DergiPark,367739,2017,62,0,https://dergipark.org.tr/tr/download/article-file/367739
+main,en,DergiPark,367768,2017,33,0,https://dergipark.org.tr/tr/download/article-file/367768
+main,en,DergiPark,393241,2017,16,0,https://dergipark.org.tr/tr/download/article-file/393241
+main,en,DergiPark,496278,2015,9,0,https://dergipark.org.tr/tr/download/article-file/496278
+main,en,DergiPark,496281,2015,14,0,https://dergipark.org.tr/tr/download/article-file/496281
+main,en,DergiPark,522708,2018,5,0,https://dergipark.org.tr/tr/download/article-file/522708
+main,en,DergiPark,533426,2018,5,0,https://dergipark.org.tr/tr/download/article-file/533426
+main,en,DergiPark,607853,2018,9,0,https://dergipark.org.tr/tr/download/article-file/607853
+main,en,DergiPark,607854,2018,8,0,https://dergipark.org.tr/tr/download/article-file/607854
+main,en,DergiPark,614044,2018,21,0,https://dergipark.org.tr/tr/download/article-file/614044
+main,en,DergiPark,619408,2019,12,0,https://dergipark.org.tr/tr/download/article-file/619408
+main,en,DergiPark,628936,2019,34,0,https://dergipark.org.tr/tr/download/article-file/628936
+main,en,DergiPark,685387,2017,24,0,https://dergipark.org.tr/tr/download/article-file/685387
+main,en,DergiPark,724099,2019,61,1,https://dergipark.org.tr/tr/download/article-file/724099
+main,en,DergiPark,724103,2019,40,0,https://dergipark.org.tr/tr/download/article-file/724103
+main,en,DergiPark,724105,2019,47,0,https://dergipark.org.tr/tr/download/article-file/724105
+main,en,DergiPark,724108,2019,50,1,https://dergipark.org.tr/tr/download/article-file/724108
+main,en,DergiPark,724112,2019,30,0,https://dergipark.org.tr/tr/download/article-file/724112
+main,en,DergiPark,760621,2019,30,0,https://dergipark.org.tr/tr/download/article-file/760621
+main,en,DergiPark,762254,2019,24,0,https://dergipark.org.tr/tr/download/article-file/762254
+main,en,DergiPark,768186,2019,30,0,https://dergipark.org.tr/tr/download/article-file/768186
+main,en,DergiPark,789704,2019,22,0,https://dergipark.org.tr/tr/download/article-file/789704
+main,en,DergiPark,789836,2019,29,0,https://dergipark.org.tr/tr/download/article-file/789836
+main,en,DergiPark,789948,2019,33,0,https://dergipark.org.tr/tr/download/article-file/789948
+main,en,DergiPark,790036,2019,24,0,https://dergipark.org.tr/tr/download/article-file/790036
+main,en,DergiPark,826667,2019,9,0,https://dergipark.org.tr/tr/download/article-file/826667
+main,en,DergiPark,826816,2019,13,0,https://dergipark.org.tr/tr/download/article-file/826816
+main,en,DergiPark,828616,2019,16,0,https://dergipark.org.tr/tr/download/article-file/828616
+main,en,DergiPark,835405,2019,29,0,https://dergipark.org.tr/tr/download/article-file/835405
+main,en,DergiPark,837713,2019,21,0,https://dergipark.org.tr/tr/download/article-file/837713
+main,en,DergiPark,917491,2019,30,0,https://dergipark.org.tr/tr/download/article-file/917491
+main,en,DergiPark,919604,2019,41,0,https://dergipark.org.tr/tr/download/article-file/919604
+main,en,DergiPark,924891,2020,53,1,https://dergipark.org.tr/tr/download/article-file/924891
+main,en,DergiPark,944166,2020,22,0,https://dergipark.org.tr/tr/download/article-file/944166
+main,en,DergiPark,985857,2020,40,1,https://dergipark.org.tr/tr/download/article-file/985857
+main,en,PeerRead,acl_2017/dev/352,2017,35,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/dev/pdfs/352.pdf
+main,en,PeerRead,acl_2017/test/496,2017,34,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/test/pdfs/496.pdf
+main,en,PeerRead,acl_2017/train/104,2017,41,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/104.pdf
+main,en,PeerRead,acl_2017/train/169,2017,33,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/169.pdf
+main,en,PeerRead,acl_2017/train/19,2017,37,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/19.pdf
+main,en,PeerRead,acl_2017/train/21,2017,40,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/21.pdf
+main,en,PeerRead,acl_2017/train/226,2017,32,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/226.pdf
+main,en,PeerRead,acl_2017/train/270,2017,42,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/270.pdf
+main,en,PeerRead,acl_2017/train/326,2017,29,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/326.pdf
+main,en,PeerRead,acl_2017/train/33,2017,40,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/33.pdf
+main,en,PeerRead,acl_2017/train/350,2017,32,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/350.pdf
+main,en,PeerRead,acl_2017/train/365,2017,34,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/365.pdf
+main,en,PeerRead,acl_2017/train/367,2017,31,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/367.pdf
+main,en,PeerRead,acl_2017/train/369,2017,31,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/369.pdf
+main,en,PeerRead,acl_2017/train/375,2017,31,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/375.pdf
+main,en,PeerRead,acl_2017/train/447,2017,37,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/447.pdf
+main,en,PeerRead,acl_2017/train/483,2017,31,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/483.pdf
+main,en,PeerRead,acl_2017/train/494,2017,35,5,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/494.pdf
+main,en,PeerRead,acl_2017/train/503,2017,41,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/503.pdf
+main,en,PeerRead,acl_2017/train/553,2017,42,4,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/553.pdf
+main,en,PeerRead,acl_2017/train/554,2017,35,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/554.pdf
+main,en,PeerRead,acl_2017/train/579,2017,40,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/579.pdf
+main,en,PeerRead,acl_2017/train/657,2017,29,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/657.pdf
+main,en,PeerRead,acl_2017/train/676,2017,30,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/676.pdf
+main,en,PeerRead,acl_2017/train/68,2017,21,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/68.pdf
+main,en,PeerRead,acl_2017/train/691,2017,33,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/691.pdf
+main,en,PeerRead,acl_2017/train/723,2017,35,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/723.pdf
+main,en,PeerRead,acl_2017/train/726,2017,36,5,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/726.pdf
+main,en,PeerRead,acl_2017/train/727,2017,35,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/727.pdf
+main,en,PeerRead,acl_2017/train/729,2017,39,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/729.pdf
+main,en,PeerRead,acl_2017/train/752,2017,42,2,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/752.pdf
+main,en,PeerRead,acl_2017/train/775,2017,37,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/775.pdf
+main,en,PeerRead,acl_2017/train/79,2017,37,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/79.pdf
+main,en,PeerRead,acl_2017/train/792,2017,26,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/792.pdf
+main,en,PeerRead,conll_2016/dev/25,2017,37,0,https://github.com/allenai/PeerRead/blob/master/data/conll_2016/dev/pdfs/25.pdf
+main,en,PeerRead,iclr_2017/dev/419,2017,32,4,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/419.pdf
+main,en,PeerRead,iclr_2017/dev/663,2017,32,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/663.pdf
+main,en,PeerRead,iclr_2017/test/518,2017,30,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/518.pdf
+main,en,PeerRead,iclr_2017/test/566,2017,42,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/566.pdf
+main,en,PeerRead,iclr_2017/test/687,2017,71,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/687.pdf
+main,en,PeerRead,iclr_2017/test/745,2017,50,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/745.pdf
+main,en,PeerRead,iclr_2017/train/342,2017,37,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/342.pdf
+main,en,PeerRead,iclr_2017/train/362,2017,42,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/362.pdf
+main,en,PeerRead,iclr_2017/train/367,2017,63,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/367.pdf
+main,en,PeerRead,iclr_2017/train/372,2017,40,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/372.pdf
+main,en,PeerRead,iclr_2017/train/380,2017,51,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/380.pdf
+main,en,PeerRead,iclr_2017/train/389,2017,39,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/389.pdf
+main,en,PeerRead,iclr_2017/train/403,2017,40,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/403.pdf
+main,en,PeerRead,iclr_2017/train/426,2017,32,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/426.pdf
+main,en,PeerRead,iclr_2017/train/436,2017,34,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/436.pdf
+main,en,PeerRead,iclr_2017/train/453,2017,30,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/453.pdf
+main,en,PeerRead,iclr_2017/train/459,2017,39,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/459.pdf
+main,en,PeerRead,iclr_2017/train/464,2017,33,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/464.pdf
+main,en,PeerRead,iclr_2017/train/476,2017,46,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/476.pdf
+main,en,PeerRead,iclr_2017/train/521,2017,22,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/521.pdf
+main,en,PeerRead,iclr_2017/train/527,2017,29,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/527.pdf
+main,en,PeerRead,iclr_2017/train/529,2017,34,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/529.pdf
+main,en,PeerRead,iclr_2017/train/569,2017,40,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/569.pdf
+main,en,PeerRead,iclr_2017/train/591,2017,34,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/591.pdf
+main,en,PeerRead,iclr_2017/train/606,2017,29,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/606.pdf
+main,en,PeerRead,iclr_2017/train/609,2017,33,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/609.pdf
+main,en,PeerRead,iclr_2017/train/643,2017,72,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/643.pdf
+main,en,PeerRead,iclr_2017/train/649,2017,34,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/649.pdf
+main,en,PeerRead,iclr_2017/train/685,2017,34,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/685.pdf
+main,en,PeerRead,iclr_2017/train/712,2017,40,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/712.pdf
+main,en,PeerRead,iclr_2017/train/761,2017,36,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/761.pdf
+main,en,PeerRead,iclr_2017/train/762,2017,30,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/762.pdf
+main,en,PeerRead,iclr_2017/train/774,2017,22,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/774.pdf
+main,tr,DergiPark,1068760,2020,17,0,https://dergipark.org.tr/tr/download/article-file/1068760
+main,tr,DergiPark,109359,2015,6,0,https://dergipark.org.tr/tr/download/article-file/109359
+main,tr,DergiPark,1128398,2020,17,1,https://dergipark.org.tr/tr/download/article-file/1128398
+main,tr,DergiPark,1128525,2020,59,0,https://dergipark.org.tr/tr/download/article-file/1128525
+main,tr,DergiPark,1142227,2020,16,0,https://dergipark.org.tr/tr/download/article-file/1142227
+main,tr,DergiPark,115469,2014,26,1,https://dergipark.org.tr/tr/download/article-file/115469
+main,tr,DergiPark,116208,2014,26,2,https://dergipark.org.tr/tr/download/article-file/116208
+main,tr,DergiPark,1210777,2020,15,0,https://dergipark.org.tr/tr/download/article-file/1210777
+main,tr,DergiPark,1279173,2020,17,0,https://dergipark.org.tr/tr/download/article-file/1279173
+main,tr,DergiPark,1291197,2021,39,4,https://dergipark.org.tr/tr/download/article-file/1291197
+main,tr,DergiPark,1331612,2020,5,0,https://dergipark.org.tr/tr/download/article-file/1331612
+main,tr,DergiPark,1372769,2020,28,0,https://dergipark.org.tr/tr/download/article-file/1372769
+main,tr,DergiPark,1382140,2020,10,0,https://dergipark.org.tr/tr/download/article-file/1382140
+main,tr,DergiPark,140503,2015,7,0,https://dergipark.org.tr/tr/download/article-file/140503
+main,tr,DergiPark,140505,2015,7,0,https://dergipark.org.tr/tr/download/article-file/140505
+main,tr,DergiPark,1413375,2020,16,0,https://dergipark.org.tr/tr/download/article-file/1413375
+main,tr,DergiPark,143451,2014,32,0,https://dergipark.org.tr/tr/download/article-file/143451
+main,tr,DergiPark,143458,2014,42,4,https://dergipark.org.tr/tr/download/article-file/143458
+main,tr,DergiPark,144629,2014,55,0,https://dergipark.org.tr/tr/download/article-file/144629
+main,tr,DergiPark,144633,2014,16,1,https://dergipark.org.tr/tr/download/article-file/144633
+main,tr,DergiPark,144643,2014,32,0,https://dergipark.org.tr/tr/download/article-file/144643
+main,tr,DergiPark,144649,2014,42,0,https://dergipark.org.tr/tr/download/article-file/144649
+main,tr,DergiPark,144652,2014,44,2,https://dergipark.org.tr/tr/download/article-file/144652
+main,tr,DergiPark,144653,2014,63,0,https://dergipark.org.tr/tr/download/article-file/144653
+main,tr,DergiPark,144655,2014,47,1,https://dergipark.org.tr/tr/download/article-file/144655
+main,tr,DergiPark,144656,2014,35,5,https://dergipark.org.tr/tr/download/article-file/144656
+main,tr,DergiPark,1460180,2021,34,0,https://dergipark.org.tr/tr/download/article-file/1460180
+main,tr,DergiPark,1462107,2021,35,0,https://dergipark.org.tr/tr/download/article-file/1462107
+main,tr,DergiPark,1469587,2020,7,0,https://dergipark.org.tr/tr/download/article-file/1469587
+main,tr,DergiPark,1487852,2020,12,0,https://dergipark.org.tr/tr/download/article-file/1487852
+main,tr,DergiPark,1488756,2021,20,0,https://dergipark.org.tr/tr/download/article-file/1488756
+main,tr,DergiPark,1498975,2021,44,0,https://dergipark.org.tr/tr/download/article-file/1498975
+main,tr,DergiPark,1527732,2021,39,0,https://dergipark.org.tr/tr/download/article-file/1527732
+main,tr,DergiPark,152832,2007,10,0,https://dergipark.org.tr/tr/download/article-file/152832
+main,tr,DergiPark,152836,2007,10,0,https://dergipark.org.tr/tr/download/article-file/152836
+main,tr,DergiPark,1544951,2021,24,0,https://dergipark.org.tr/tr/download/article-file/1544951
+main,tr,DergiPark,160346,2016,28,0,https://dergipark.org.tr/tr/download/article-file/160346
+main,tr,DergiPark,1693937,2021,14,0,https://dergipark.org.tr/tr/download/article-file/1693937
+main,tr,DergiPark,174250,2016,74,3,https://dergipark.org.tr/tr/download/article-file/174250
+main,tr,DergiPark,1784876,2021,45,4,https://dergipark.org.tr/tr/download/article-file/1784876
+main,tr,DergiPark,180588,2016,16,1,https://dergipark.org.tr/tr/download/article-file/180588
+main,tr,DergiPark,180602,2016,6,0,https://dergipark.org.tr/tr/download/article-file/180602
+main,tr,DergiPark,1841014,2021,27,0,https://dergipark.org.tr/tr/download/article-file/1841014
+main,tr,DergiPark,1871692,2020,19,0,https://dergipark.org.tr/tr/download/article-file/1871692
+main,tr,DergiPark,201873,2016,85,0,https://dergipark.org.tr/tr/download/article-file/201873
+main,tr,DergiPark,201876,2016,37,4,https://dergipark.org.tr/tr/download/article-file/201876
+main,tr,DergiPark,206283,2015,16,0,https://dergipark.org.tr/tr/download/article-file/206283
+main,tr,DergiPark,206941,2005,8,0,https://dergipark.org.tr/tr/download/article-file/206941
+main,tr,DergiPark,208119,2015,17,0,https://dergipark.org.tr/tr/download/article-file/208119
+main,tr,DergiPark,208120,2015,6,0,https://dergipark.org.tr/tr/download/article-file/208120
+main,tr,DergiPark,210824,2016,37,0,https://dergipark.org.tr/tr/download/article-file/210824
+main,tr,DergiPark,214347,2016,11,0,https://dergipark.org.tr/tr/download/article-file/214347
+main,tr,DergiPark,228487,2016,9,0,https://dergipark.org.tr/tr/download/article-file/228487
+main,tr,DergiPark,335051,2017,22,0,https://dergipark.org.tr/tr/download/article-file/335051
+main,tr,DergiPark,356441,2017,70,2,https://dergipark.org.tr/tr/download/article-file/356441
+main,tr,DergiPark,356464,2017,41,1,https://dergipark.org.tr/tr/download/article-file/356464
+main,tr,DergiPark,356466,2017,38,0,https://dergipark.org.tr/tr/download/article-file/356466
+main,tr,DergiPark,356471,2017,36,2,https://dergipark.org.tr/tr/download/article-file/356471
+main,tr,DergiPark,372431,2017,14,0,https://dergipark.org.tr/tr/download/article-file/372431
+main,tr,DergiPark,395152,2017,32,1,https://dergipark.org.tr/tr/download/article-file/395152
+main,tr,DergiPark,429132,2018,8,0,https://dergipark.org.tr/tr/download/article-file/429132
+main,tr,DergiPark,443520,2017,26,0,https://dergipark.org.tr/tr/download/article-file/443520
+main,tr,DergiPark,450555,2017,55,1,https://dergipark.org.tr/tr/download/article-file/450555
+main,tr,DergiPark,488557,2021,5,0,https://dergipark.org.tr/tr/download/article-file/488557
+main,tr,DergiPark,497327,2016,42,1,https://dergipark.org.tr/tr/download/article-file/497327
+main,tr,DergiPark,514083,2017,6,0,https://dergipark.org.tr/tr/download/article-file/514083
+main,tr,DergiPark,514084,2017,10,0,https://dergipark.org.tr/tr/download/article-file/514084
+main,tr,DergiPark,525942,2018,30,1,https://dergipark.org.tr/tr/download/article-file/525942
+main,tr,DergiPark,525943,2018,13,1,https://dergipark.org.tr/tr/download/article-file/525943
+main,tr,DergiPark,525998,2018,22,0,https://dergipark.org.tr/tr/download/article-file/525998
+main,tr,DergiPark,529780,2018,46,2,https://dergipark.org.tr/tr/download/article-file/529780
+main,tr,DergiPark,530214,2018,22,0,https://dergipark.org.tr/tr/download/article-file/530214
+main,tr,DergiPark,536189,2018,35,0,https://dergipark.org.tr/tr/download/article-file/536189
+main,tr,DergiPark,543196,2017,6,0,https://dergipark.org.tr/tr/download/article-file/543196
+main,tr,DergiPark,543201,2017,35,0,https://dergipark.org.tr/tr/download/article-file/543201
+main,tr,DergiPark,543206,2018,15,0,https://dergipark.org.tr/tr/download/article-file/543206
+main,tr,DergiPark,568023,2018,15,0,https://dergipark.org.tr/tr/download/article-file/568023
+main,tr,DergiPark,568045,2018,16,1,https://dergipark.org.tr/tr/download/article-file/568045
+main,tr,DergiPark,568052,2018,32,1,https://dergipark.org.tr/tr/download/article-file/568052
+main,tr,DergiPark,584730,2018,28,1,https://dergipark.org.tr/tr/download/article-file/584730
+main,tr,DergiPark,584747,2018,35,0,https://dergipark.org.tr/tr/download/article-file/584747
+main,tr,DergiPark,603539,2018,5,0,https://dergipark.org.tr/tr/download/article-file/603539
+main,tr,DergiPark,614041,2018,6,0,https://dergipark.org.tr/tr/download/article-file/614041
+main,tr,DergiPark,614074,2018,5,0,https://dergipark.org.tr/tr/download/article-file/614074
+main,tr,DergiPark,618396,2019,15,0,https://dergipark.org.tr/tr/download/article-file/618396
+main,tr,DergiPark,619050,2019,46,0,https://dergipark.org.tr/tr/download/article-file/619050
+main,tr,DergiPark,631855,2018,29,0,https://dergipark.org.tr/tr/download/article-file/631855
+main,tr,DergiPark,631919,2018,20,2,https://dergipark.org.tr/tr/download/article-file/631919
+main,tr,DergiPark,694771,2019,149,1,https://dergipark.org.tr/tr/download/article-file/694771
+main,tr,DergiPark,715138,2019,21,0,https://dergipark.org.tr/tr/download/article-file/715138
+main,tr,DergiPark,721276,2019,47,0,https://dergipark.org.tr/tr/download/article-file/721276
+main,tr,DergiPark,741608,2019,24,0,https://dergipark.org.tr/tr/download/article-file/741608
+main,tr,DergiPark,791056,2019,21,1,https://dergipark.org.tr/tr/download/article-file/791056
+main,tr,DergiPark,791058,2019,22,0,https://dergipark.org.tr/tr/download/article-file/791058
+main,tr,DergiPark,830681,2019,29,0,https://dergipark.org.tr/tr/download/article-file/830681
+main,tr,DergiPark,830702,2019,29,1,https://dergipark.org.tr/tr/download/article-file/830702
+main,tr,DergiPark,864335,2019,15,0,https://dergipark.org.tr/tr/download/article-file/864335
+main,tr,DergiPark,878989,2019,17,0,https://dergipark.org.tr/tr/download/article-file/878989
+main,tr,DergiPark,891872,2019,13,0,https://dergipark.org.tr/tr/download/article-file/891872
+main,tr,DergiPark,911937,2019,20,0,https://dergipark.org.tr/tr/download/article-file/911937
+main,tr,DergiPark,916515,2020,18,0,https://dergipark.org.tr/tr/download/article-file/916515
+main,tr,DergiPark,918828,2020,10,0,https://dergipark.org.tr/tr/download/article-file/918828
+main,tr,DergiPark,918843,2020,17,1,https://dergipark.org.tr/tr/download/article-file/918843
+main,tr,DergiPark,920982,2020,5,0,https://dergipark.org.tr/tr/download/article-file/920982
+other,de,OpenAlex,W1490900858,2021 or earlier,21,0,https://openalex.org/W1490900858
+other,de,OpenAlex,W1557092850,2021 or earlier,90,3,https://openalex.org/W1557092850
+other,de,OpenAlex,W1571046558,2021 or earlier,24,1,https://openalex.org/W1571046558
+other,de,OpenAlex,W1729231646,2021 or earlier,90,1,https://openalex.org/W1729231646
+other,de,OpenAlex,W186301317,2021 or earlier,90,1,https://openalex.org/W186301317
+other,de,OpenAlex,W1969197167,2021 or earlier,22,3,https://openalex.org/W1969197167
+other,de,OpenAlex,W1995849643,2021 or earlier,32,0,https://openalex.org/W1995849643
+other,de,OpenAlex,W2149942329,2021 or earlier,13,0,https://openalex.org/W2149942329
+other,de,OpenAlex,W2489454653,2021 or earlier,90,2,https://openalex.org/W2489454653
+other,de,OpenAlex,W2501202038,2021 or earlier,13,0,https://openalex.org/W2501202038
+other,de,OpenAlex,W2607174000,2021 or earlier,43,2,https://openalex.org/W2607174000
+other,de,OpenAlex,W2611771446,2021 or earlier,90,6,https://openalex.org/W2611771446
+other,de,OpenAlex,W2620562072,2021 or earlier,36,0,https://openalex.org/W2620562072
+other,de,OpenAlex,W2771502607,2021 or earlier,90,1,https://openalex.org/W2771502607
+other,de,OpenAlex,W2801755687,2021 or earlier,88,0,https://openalex.org/W2801755687
+other,de,OpenAlex,W2803873087,2021 or earlier,11,3,https://openalex.org/W2803873087
+other,de,OpenAlex,W2884338177,2021 or earlier,20,0,https://openalex.org/W2884338177
+other,de,OpenAlex,W2894951315,2021 or earlier,45,0,https://openalex.org/W2894951315
+other,de,OpenAlex,W2915644567,2021 or earlier,9,0,https://openalex.org/W2915644567
+other,de,OpenAlex,W2921332489,2021 or earlier,90,2,https://openalex.org/W2921332489
+other,de,OpenAlex,W2937029883,2021 or earlier,90,0,https://openalex.org/W2937029883
+other,de,OpenAlex,W2965127487,2021 or earlier,17,1,https://openalex.org/W2965127487
+other,de,OpenAlex,W3048387477,2021 or earlier,10,0,https://openalex.org/W3048387477
+other,de,OpenAlex,W3080319911,2021 or earlier,11,0,https://openalex.org/W3080319911
+other,de,OpenAlex,W3091626680,2021 or earlier,27,4,https://openalex.org/W3091626680
+other,de,OpenAlex,W3092048728,2021 or earlier,10,1,https://openalex.org/W3092048728
+other,de,OpenAlex,W3112305106,2021 or earlier,18,1,https://openalex.org/W3112305106
+other,de,OpenAlex,W3113394916,2021 or earlier,11,3,https://openalex.org/W3113394916
+other,de,OpenAlex,W3115280413,2021 or earlier,13,0,https://openalex.org/W3115280413
+other,de,OpenAlex,W3117540904,2021 or earlier,13,0,https://openalex.org/W3117540904
+other,de,OpenAlex,W3120324911,2021 or earlier,21,0,https://openalex.org/W3120324911
+other,de,OpenAlex,W3133459928,2021 or earlier,63,0,https://openalex.org/W3133459928
+other,de,OpenAlex,W3153044402,2021 or earlier,17,0,https://openalex.org/W3153044402
+other,de,OpenAlex,W3154051698,2021 or earlier,90,2,https://openalex.org/W3154051698
+other,de,OpenAlex,W3154061079,2021 or earlier,90,0,https://openalex.org/W3154061079
+other,de,OpenAlex,W3159449688,2021 or earlier,14,0,https://openalex.org/W3159449688
+other,de,OpenAlex,W3160049903,2021 or earlier,16,1,https://openalex.org/W3160049903
+other,de,OpenAlex,W3163668116,2021 or earlier,90,0,https://openalex.org/W3163668116
+other,de,OpenAlex,W3168912403,2021 or earlier,24,0,https://openalex.org/W3168912403
+other,de,OpenAlex,W3172862437,2021 or earlier,64,0,https://openalex.org/W3172862437
+other,de,OpenAlex,W3176721855,2021 or earlier,8,0,https://openalex.org/W3176721855
+other,de,OpenAlex,W3187605183,2021 or earlier,28,4,https://openalex.org/W3187605183
+other,de,OpenAlex,W3196571536,2021 or earlier,90,0,https://openalex.org/W3196571536
+other,de,OpenAlex,W3199113216,2021 or earlier,16,0,https://openalex.org/W3199113216
+other,de,OpenAlex,W3203262178,2021 or earlier,90,0,https://openalex.org/W3203262178
+other,de,OpenAlex,W3205741286,2021 or earlier,58,3,https://openalex.org/W3205741286
+other,de,OpenAlex,W3208354301,2021 or earlier,10,0,https://openalex.org/W3208354301
+other,de,OpenAlex,W3208677497,2021 or earlier,13,0,https://openalex.org/W3208677497
+other,de,OpenAlex,W3217375010,2021 or earlier,83,0,https://openalex.org/W3217375010
+other,de,OpenAlex,W3217715497,2021 or earlier,9,0,https://openalex.org/W3217715497
+other,de,OpenAlex,W4205403430,2021 or earlier,39,3,https://openalex.org/W4205403430
+other,de,OpenAlex,W4205993789,2021 or earlier,20,0,https://openalex.org/W4205993789
+other,de,OpenAlex,W4206338571,2021 or earlier,8,0,https://openalex.org/W4206338571
+other,de,OpenAlex,W4206362833,2021 or earlier,17,1,https://openalex.org/W4206362833
+other,de,OpenAlex,W4207030189,2021 or earlier,90,3,https://openalex.org/W4207030189
+other,de,OpenAlex,W4210572051,2021 or earlier,90,2,https://openalex.org/W4210572051
+other,de,OpenAlex,W4211146322,2021 or earlier,16,0,https://openalex.org/W4211146322
+other,de,OpenAlex,W4213160627,2021 or earlier,9,0,https://openalex.org/W4213160627
+other,de,OpenAlex,W4213208162,2021 or earlier,20,0,https://openalex.org/W4213208162
+other,de,OpenAlex,W4214908115,2021 or earlier,36,2,https://openalex.org/W4214908115
+other,de,OpenAlex,W4224987895,2021 or earlier,12,0,https://openalex.org/W4224987895
+other,de,OpenAlex,W4224988763,2021 or earlier,22,2,https://openalex.org/W4224988763
+other,de,OpenAlex,W4225145257,2021 or earlier,18,0,https://openalex.org/W4225145257
+other,de,OpenAlex,W4225412873,2021 or earlier,15,1,https://openalex.org/W4225412873
+other,de,OpenAlex,W4225889715,2021 or earlier,64,5,https://openalex.org/W4225889715
+other,de,OpenAlex,W4226146331,2021 or earlier,18,0,https://openalex.org/W4226146331
+other,de,OpenAlex,W4226149401,2021 or earlier,31,2,https://openalex.org/W4226149401
+other,de,OpenAlex,W4226373241,2021 or earlier,16,1,https://openalex.org/W4226373241
+other,de,OpenAlex,W4234072544,2021 or earlier,90,3,https://openalex.org/W4234072544
+other,de,OpenAlex,W4234219271,2021 or earlier,90,1,https://openalex.org/W4234219271
+other,de,OpenAlex,W4240144530,2021 or earlier,90,4,https://openalex.org/W4240144530
+other,de,OpenAlex,W4253504867,2021 or earlier,10,0,https://openalex.org/W4253504867
+other,de,OpenAlex,W4281385808,2021 or earlier,90,2,https://openalex.org/W4281385808
+other,de,OpenAlex,W4283783302,2021 or earlier,90,2,https://openalex.org/W4283783302
+other,de,OpenAlex,W4286844545,2021 or earlier,23,0,https://openalex.org/W4286844545
+other,de,OpenAlex,W4286879646,2021 or earlier,52,12,https://openalex.org/W4286879646
+other,de,OpenAlex,W4287019520,2021 or earlier,13,0,https://openalex.org/W4287019520
+other,de,OpenAlex,W4287115886,2021 or earlier,13,1,https://openalex.org/W4287115886
+other,de,OpenAlex,W4287125754,2021 or earlier,20,3,https://openalex.org/W4287125754
+other,de,OpenAlex,W4287167160,2021 or earlier,21,0,https://openalex.org/W4287167160
+other,de,OpenAlex,W4287667000,2021 or earlier,47,6,https://openalex.org/W4287667000
+other,de,OpenAlex,W4287777922,2021 or earlier,17,2,https://openalex.org/W4287777922
+other,de,OpenAlex,W4287803121,2021 or earlier,27,9,https://openalex.org/W4287803121
+other,de,OpenAlex,W4287822516,2021 or earlier,9,0,https://openalex.org/W4287822516
+other,de,OpenAlex,W4287995737,2021 or earlier,10,0,https://openalex.org/W4287995737
+other,de,OpenAlex,W4288098704,2021 or earlier,28,2,https://openalex.org/W4288098704
+other,de,OpenAlex,W4288303664,2021 or earlier,8,0,https://openalex.org/W4288303664
+other,de,OpenAlex,W4289730731,2021 or earlier,8,0,https://openalex.org/W4289730731
+other,de,OpenAlex,W4289803675,2021 or earlier,15,0,https://openalex.org/W4289803675
+other,de,OpenAlex,W4289805219,2021 or earlier,36,2,https://openalex.org/W4289805219
+other,de,OpenAlex,W4290470451,2021 or earlier,55,7,https://openalex.org/W4290470451
+other,de,OpenAlex,W4290471198,2021 or earlier,90,0,https://openalex.org/W4290471198
+other,de,OpenAlex,W4290701335,2021 or earlier,9,0,https://openalex.org/W4290701335
+other,de,OpenAlex,W4292354096,2021 or earlier,10,0,https://openalex.org/W4292354096
+other,de,OpenAlex,W4292408242,2021 or earlier,18,0,https://openalex.org/W4292408242
+other,de,OpenAlex,W4292448572,2021 or earlier,13,1,https://openalex.org/W4292448572
+other,de,OpenAlex,W4292477445,2021 or earlier,21,0,https://openalex.org/W4292477445
+other,de,OpenAlex,W4292585803,2021 or earlier,78,4,https://openalex.org/W4292585803
+other,de,OpenAlex,W4292646299,2021 or earlier,28,1,https://openalex.org/W4292646299
+other,de,OpenAlex,W4292728131,2021 or earlier,14,1,https://openalex.org/W4292728131
+other,de,OpenAlex,W4292735491,2021 or earlier,48,3,https://openalex.org/W4292735491
+other,de,OpenAlex,W4292735764,2021 or earlier,30,3,https://openalex.org/W4292735764
+other,de,OpenAlex,W4292763073,2021 or earlier,26,0,https://openalex.org/W4292763073
+other,de,OpenAlex,W4293256765,2021 or earlier,16,1,https://openalex.org/W4293256765
+other,de,OpenAlex,W4293326669,2021 or earlier,21,2,https://openalex.org/W4293326669
+other,de,OpenAlex,W4293363043,2021 or earlier,34,5,https://openalex.org/W4293363043
+other,de,OpenAlex,W4294969938,2021 or earlier,13,0,https://openalex.org/W4294969938
+other,de,OpenAlex,W4295236058,2021 or earlier,24,0,https://openalex.org/W4295236058
+other,de,OpenAlex,W4295719462,2021 or earlier,15,0,https://openalex.org/W4295719462
+other,de,OpenAlex,W4296487860,2021 or earlier,31,0,https://openalex.org/W4296487860
+other,de,OpenAlex,W4297822792,2021 or earlier,56,0,https://openalex.org/W4297822792
+other,de,OpenAlex,W4298184702,2021 or earlier,11,0,https://openalex.org/W4298184702
+other,de,OpenAlex,W4299830893,2021 or earlier,41,5,https://openalex.org/W4299830893
+other,de,OpenAlex,W4300564401,2021 or earlier,37,0,https://openalex.org/W4300564401
+other,de,OpenAlex,W4302444336,2021 or earlier,90,3,https://openalex.org/W4302444336
+other,de,OpenAlex,W4303199194,2021 or earlier,13,0,https://openalex.org/W4303199194
+other,de,OpenAlex,W4306775088,2021 or earlier,38,1,https://openalex.org/W4306775088
+other,de,OpenAlex,W4306983649,2021 or earlier,90,0,https://openalex.org/W4306983649
+other,de,OpenAlex,W4306986980,2021 or earlier,22,1,https://openalex.org/W4306986980
+other,de,OpenAlex,W4307366328,2021 or earlier,49,3,https://openalex.org/W4307366328
+other,de,OpenAlex,W4307484509,2021 or earlier,23,6,https://openalex.org/W4307484509
+other,de,OpenAlex,W4308204896,2021 or earlier,90,1,https://openalex.org/W4308204896
+other,de,OpenAlex,W4309500035,2021 or earlier,90,1,https://openalex.org/W4309500035
+other,de,OpenAlex,W4311910884,2021 or earlier,29,2,https://openalex.org/W4311910884
+other,de,OpenAlex,W4312235702,2021 or earlier,30,1,https://openalex.org/W4312235702
+other,de,OpenAlex,W4312318325,2021 or earlier,90,9,https://openalex.org/W4312318325
+other,de,OpenAlex,W4312833397,2021 or earlier,9,0,https://openalex.org/W4312833397
+other,de,OpenAlex,W4312927719,2021 or earlier,15,0,https://openalex.org/W4312927719
+other,de,OpenAlex,W4313144090,2021 or earlier,16,0,https://openalex.org/W4313144090
+other,de,OpenAlex,W4317486294,2021 or earlier,90,2,https://openalex.org/W4317486294
+other,de,OpenAlex,W4317490309,2021 or earlier,90,0,https://openalex.org/W4317490309
+other,de,OpenAlex,W4318248741,2021 or earlier,52,7,https://openalex.org/W4318248741
+other,de,OpenAlex,W4318540318,2021 or earlier,15,0,https://openalex.org/W4318540318
+other,de,OpenAlex,W4319996814,2021 or earlier,23,1,https://openalex.org/W4319996814
+other,de,OpenAlex,W4321478588,2021 or earlier,11,0,https://openalex.org/W4321478588
+other,de,OpenAlex,W4323318747,2021 or earlier,90,3,https://openalex.org/W4323318747
+other,de,OpenAlex,W4323358857,2021 or earlier,90,3,https://openalex.org/W4323358857
+other,de,OpenAlex,W4360992673,2021 or earlier,90,0,https://openalex.org/W4360992673
+other,de,OpenAlex,W4363682694,2021 or earlier,90,13,https://openalex.org/W4363682694
+other,de,OpenAlex,W4365441225,2021 or earlier,14,0,https://openalex.org/W4365441225
+other,de,OpenAlex,W4366232127,2021 or earlier,90,1,https://openalex.org/W4366232127
+other,de,OpenAlex,W4372052953,2021 or earlier,8,0,https://openalex.org/W4372052953
+other,de,OpenAlex,W4372291184,2021 or earlier,23,0,https://openalex.org/W4372291184
+other,de,OpenAlex,W4378951061,2021 or earlier,10,0,https://openalex.org/W4378951061
+other,de,OpenAlex,W4379924420,2021 or earlier,40,1,https://openalex.org/W4379924420
+other,de,OpenAlex,W4381706134,2021 or earlier,13,0,https://openalex.org/W4381706134
+other,de,OpenAlex,W4382678407,2021 or earlier,9,0,https://openalex.org/W4382678407
+other,de,OpenAlex,W4384825377,2021 or earlier,84,0,https://openalex.org/W4384825377
+other,de,OpenAlex,W4385505805,2021 or earlier,67,0,https://openalex.org/W4385505805
+other,de,OpenAlex,W4388172181,2021 or earlier,15,0,https://openalex.org/W4388172181
+other,de,OpenAlex,W4388287821,2021 or earlier,16,0,https://openalex.org/W4388287821
+other,de,OpenAlex,W4388473924,2021 or earlier,9,0,https://openalex.org/W4388473924
+other,de,OpenAlex,W4388474275,2021 or earlier,15,2,https://openalex.org/W4388474275
+other,de,OpenAlex,W4389981532,2021 or earlier,30,3,https://openalex.org/W4389981532
+other,de,OpenAlex,W4390713714,2021 or earlier,9,0,https://openalex.org/W4390713714
+other,de,OpenAlex,W4390847539,2021 or earlier,90,6,https://openalex.org/W4390847539
+other,de,OpenAlex,W4390919305,2021 or earlier,16,0,https://openalex.org/W4390919305
+other,de,OpenAlex,W4391794336,2021 or earlier,90,0,https://openalex.org/W4391794336
+other,de,OpenAlex,W4392265186,2021 or earlier,17,0,https://openalex.org/W4392265186
+other,de,OpenAlex,W4392720924,2021 or earlier,12,0,https://openalex.org/W4392720924
+other,en,DergiPark,100680,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/100680
+other,en,DergiPark,1034614,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/1034614
+other,en,DergiPark,1039581,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/1039581
+other,en,DergiPark,1068794,2021 or earlier,6,0,https://dergipark.org.tr/tr/download/article-file/1068794
+other,en,DergiPark,1105139,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/1105139
+other,en,DergiPark,1109767,2021 or earlier,22,0,https://dergipark.org.tr/tr/download/article-file/1109767
+other,en,DergiPark,1112638,2021 or earlier,25,0,https://dergipark.org.tr/tr/download/article-file/1112638
+other,en,DergiPark,1114186,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/1114186
+other,en,DergiPark,1116077,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/1116077
+other,en,DergiPark,1117944,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/1117944
+other,en,DergiPark,1117967,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/1117967
+other,en,DergiPark,111814,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/111814
+other,en,DergiPark,1121687,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/1121687
+other,en,DergiPark,1122677,2021 or earlier,37,0,https://dergipark.org.tr/tr/download/article-file/1122677
+other,en,DergiPark,1123443,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/1123443
+other,en,DergiPark,1134375,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/1134375
+other,en,DergiPark,1154786,2021 or earlier,44,0,https://dergipark.org.tr/tr/download/article-file/1154786
+other,en,DergiPark,1173433,2021 or earlier,33,0,https://dergipark.org.tr/tr/download/article-file/1173433
+other,en,DergiPark,1174353,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/1174353
+other,en,DergiPark,1174494,2021 or earlier,60,0,https://dergipark.org.tr/tr/download/article-file/1174494
+other,en,DergiPark,1174498,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/1174498
+other,en,DergiPark,1174741,2021 or earlier,35,0,https://dergipark.org.tr/tr/download/article-file/1174741
+other,en,DergiPark,1174743,2021 or earlier,65,0,https://dergipark.org.tr/tr/download/article-file/1174743
+other,en,DergiPark,1174745,2021 or earlier,36,0,https://dergipark.org.tr/tr/download/article-file/1174745
+other,en,DergiPark,1178870,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/1178870
+other,en,DergiPark,1178874,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/1178874
+other,en,DergiPark,1178875,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/1178875
+other,en,DergiPark,1178877,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/1178877
+other,en,DergiPark,1178888,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/1178888
+other,en,DergiPark,1178891,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/1178891
+other,en,DergiPark,1316973,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/1316973
+other,en,DergiPark,1318852,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/1318852
+other,en,DergiPark,1348205,2021 or earlier,3,0,https://dergipark.org.tr/tr/download/article-file/1348205
+other,en,DergiPark,1361772,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/1361772
+other,en,DergiPark,1361970,2021 or earlier,34,0,https://dergipark.org.tr/tr/download/article-file/1361970
+other,en,DergiPark,1402803,2021 or earlier,19,0,https://dergipark.org.tr/tr/download/article-file/1402803
+other,en,DergiPark,140490,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/140490
+other,en,DergiPark,141458,2021 or earlier,27,0,https://dergipark.org.tr/tr/download/article-file/141458
+other,en,DergiPark,141462,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/141462
+other,en,DergiPark,141463,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/141463
+other,en,DergiPark,141465,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/141465
+other,en,DergiPark,141473,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/141473
+other,en,DergiPark,141478,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/141478
+other,en,DergiPark,144664,2021 or earlier,34,0,https://dergipark.org.tr/tr/download/article-file/144664
+other,en,DergiPark,1479671,2021 or earlier,47,0,https://dergipark.org.tr/tr/download/article-file/1479671
+other,en,DergiPark,147988,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/147988
+other,en,DergiPark,147993,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/147993
+other,en,DergiPark,147997,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/147997
+other,en,DergiPark,148001,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/148001
+other,en,DergiPark,148006,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/148006
+other,en,DergiPark,1480948,2021 or earlier,27,0,https://dergipark.org.tr/tr/download/article-file/1480948
+other,en,DergiPark,1690547,2021 or earlier,53,0,https://dergipark.org.tr/tr/download/article-file/1690547
+other,en,DergiPark,1690818,2021 or earlier,53,1,https://dergipark.org.tr/tr/download/article-file/1690818
+other,en,DergiPark,1691640,2021 or earlier,77,0,https://dergipark.org.tr/tr/download/article-file/1691640
+other,en,DergiPark,1693548,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/1693548
+other,en,DergiPark,1745226,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/1745226
+other,en,DergiPark,1753005,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/1753005
+other,en,DergiPark,179000,2021 or earlier,5,0,https://dergipark.org.tr/tr/download/article-file/179000
+other,en,DergiPark,207881,2021 or earlier,7,0,https://dergipark.org.tr/tr/download/article-file/207881
+other,en,DergiPark,210184,2021 or earlier,10,0,https://dergipark.org.tr/tr/download/article-file/210184
+other,en,DergiPark,210185,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/210185
+other,en,DergiPark,210188,2021 or earlier,6,0,https://dergipark.org.tr/tr/download/article-file/210188
+other,en,DergiPark,210192,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/210192
+other,en,DergiPark,210196,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/210196
+other,en,DergiPark,222000,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/222000
+other,en,DergiPark,228485,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/228485
+other,en,DergiPark,232476,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/232476
+other,en,DergiPark,232580,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/232580
+other,en,DergiPark,233315,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/233315
+other,en,DergiPark,236585,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/236585
+other,en,DergiPark,236982,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/236982
+other,en,DergiPark,236999,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/236999
+other,en,DergiPark,237168,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/237168
+other,en,DergiPark,258552,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/258552
+other,en,DergiPark,258562,2021 or earlier,85,0,https://dergipark.org.tr/tr/download/article-file/258562
+other,en,DergiPark,355548,2021 or earlier,9,0,https://dergipark.org.tr/tr/download/article-file/355548
+other,en,DergiPark,361763,2021 or earlier,32,0,https://dergipark.org.tr/tr/download/article-file/361763
+other,en,DergiPark,361765,2021 or earlier,41,0,https://dergipark.org.tr/tr/download/article-file/361765
+other,en,DergiPark,361773,2021 or earlier,36,0,https://dergipark.org.tr/tr/download/article-file/361773
+other,en,DergiPark,361782,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/361782
+other,en,DergiPark,361786,2021 or earlier,25,0,https://dergipark.org.tr/tr/download/article-file/361786
+other,en,DergiPark,361800,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/361800
+other,en,DergiPark,361801,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/361801
+other,en,DergiPark,364531,2021 or earlier,42,0,https://dergipark.org.tr/tr/download/article-file/364531
+other,en,DergiPark,364537,2021 or earlier,27,0,https://dergipark.org.tr/tr/download/article-file/364537
+other,en,DergiPark,364564,2021 or earlier,54,0,https://dergipark.org.tr/tr/download/article-file/364564
+other,en,DergiPark,364565,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/364565
+other,en,DergiPark,364569,2021 or earlier,39,0,https://dergipark.org.tr/tr/download/article-file/364569
+other,en,DergiPark,364587,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/364587
+other,en,DergiPark,364614,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/364614
+other,en,DergiPark,364661,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/364661
+other,en,DergiPark,367716,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/367716
+other,en,DergiPark,367720,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/367720
+other,en,DergiPark,367727,2021 or earlier,47,0,https://dergipark.org.tr/tr/download/article-file/367727
+other,en,DergiPark,367733,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/367733
+other,en,DergiPark,367748,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/367748
+other,en,DergiPark,367761,2021 or earlier,53,0,https://dergipark.org.tr/tr/download/article-file/367761
+other,en,DergiPark,381005,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/381005
+other,en,DergiPark,396426,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/396426
+other,en,DergiPark,427801,2021 or earlier,27,0,https://dergipark.org.tr/tr/download/article-file/427801
+other,en,DergiPark,479198,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/479198
+other,en,DergiPark,522698,2021 or earlier,6,0,https://dergipark.org.tr/tr/download/article-file/522698
+other,en,DergiPark,533419,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/533419
+other,en,DergiPark,603506,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/603506
+other,en,DergiPark,607827,2021 or earlier,10,0,https://dergipark.org.tr/tr/download/article-file/607827
+other,en,DergiPark,607850,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/607850
+other,en,DergiPark,608238,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/608238
+other,en,DergiPark,608974,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/608974
+other,en,DergiPark,608978,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/608978
+other,en,DergiPark,618257,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/618257
+other,en,DergiPark,618340,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/618340
+other,en,DergiPark,619753,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/619753
+other,en,DergiPark,641567,2021 or earlier,34,0,https://dergipark.org.tr/tr/download/article-file/641567
+other,en,DergiPark,648172,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/648172
+other,en,DergiPark,648177,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/648177
+other,en,DergiPark,684500,2021 or earlier,32,0,https://dergipark.org.tr/tr/download/article-file/684500
+other,en,DergiPark,684515,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/684515
+other,en,DergiPark,684522,2021 or earlier,8,0,https://dergipark.org.tr/tr/download/article-file/684522
+other,en,DergiPark,684526,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/684526
+other,en,DergiPark,685418,2021 or earlier,10,0,https://dergipark.org.tr/tr/download/article-file/685418
+other,en,DergiPark,706942,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/706942
+other,en,DergiPark,724101,2021 or earlier,39,0,https://dergipark.org.tr/tr/download/article-file/724101
+other,en,DergiPark,749036,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/749036
+other,en,DergiPark,749672,2021 or earlier,35,0,https://dergipark.org.tr/tr/download/article-file/749672
+other,en,DergiPark,754651,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/754651
+other,en,DergiPark,754679,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/754679
+other,en,DergiPark,754683,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/754683
+other,en,DergiPark,760666,2021 or earlier,19,0,https://dergipark.org.tr/tr/download/article-file/760666
+other,en,DergiPark,760680,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/760680
+other,en,DergiPark,762203,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/762203
+other,en,DergiPark,762228,2021 or earlier,31,0,https://dergipark.org.tr/tr/download/article-file/762228
+other,en,DergiPark,766828,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/766828
+other,en,DergiPark,786544,2021 or earlier,16,1,https://dergipark.org.tr/tr/download/article-file/786544
+other,en,DergiPark,789947,2021 or earlier,83,0,https://dergipark.org.tr/tr/download/article-file/789947
+other,en,DergiPark,790007,2021 or earlier,44,0,https://dergipark.org.tr/tr/download/article-file/790007
+other,en,DergiPark,799705,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/799705
+other,en,DergiPark,799708,2021 or earlier,27,1,https://dergipark.org.tr/tr/download/article-file/799708
+other,en,DergiPark,801362,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/801362
+other,en,DergiPark,826664,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/826664
+other,en,DergiPark,826666,2021 or earlier,7,0,https://dergipark.org.tr/tr/download/article-file/826666
+other,en,DergiPark,835375,2021 or earlier,32,0,https://dergipark.org.tr/tr/download/article-file/835375
+other,en,DergiPark,835397,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/835397
+other,en,DergiPark,916942,2021 or earlier,19,2,https://dergipark.org.tr/tr/download/article-file/916942
+other,en,DergiPark,918840,2021 or earlier,22,0,https://dergipark.org.tr/tr/download/article-file/918840
+other,en,DergiPark,919635,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/919635
+other,en,DergiPark,919636,2021 or earlier,19,0,https://dergipark.org.tr/tr/download/article-file/919636
+other,en,DergiPark,921275,2021 or earlier,42,0,https://dergipark.org.tr/tr/download/article-file/921275
+other,en,DergiPark,992836,2021 or earlier,91,4,https://dergipark.org.tr/tr/download/article-file/992836
+other,en,PeerRead,acl_2017/dev/173,2021 or earlier,29,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/dev/pdfs/173.pdf
+other,en,PeerRead,acl_2017/dev/660,2021 or earlier,41,6,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/dev/pdfs/660.pdf
+other,en,PeerRead,acl_2017/train/134,2021 or earlier,39,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/134.pdf
+other,en,PeerRead,acl_2017/train/237,2021 or earlier,33,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/237.pdf
+other,en,PeerRead,acl_2017/train/26,2021 or earlier,39,2,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/26.pdf
+other,en,PeerRead,acl_2017/train/331,2021 or earlier,43,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/331.pdf
+other,en,PeerRead,acl_2017/train/395,2021 or earlier,40,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/395.pdf
+other,en,PeerRead,acl_2017/train/444,2021 or earlier,31,4,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/444.pdf
+other,en,PeerRead,acl_2017/train/467,2021 or earlier,40,6,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/467.pdf
+other,en,PeerRead,acl_2017/train/484,2021 or earlier,35,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/484.pdf
+other,en,PeerRead,acl_2017/train/501,2021 or earlier,43,2,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/501.pdf
+other,en,PeerRead,acl_2017/train/524,2021 or earlier,37,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/524.pdf
+other,en,PeerRead,acl_2017/train/562,2021 or earlier,43,10,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/562.pdf
+other,en,PeerRead,acl_2017/train/564,2021 or earlier,36,8,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/564.pdf
+other,en,PeerRead,acl_2017/train/614,2021 or earlier,48,4,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/614.pdf
+other,en,PeerRead,acl_2017/train/649,2021 or earlier,36,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/649.pdf
+other,en,PeerRead,acl_2017/train/654,2021 or earlier,37,8,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/654.pdf
+other,en,PeerRead,acl_2017/train/66,2021 or earlier,42,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/66.pdf
+other,en,PeerRead,acl_2017/train/706,2021 or earlier,36,3,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/706.pdf
+other,en,PeerRead,acl_2017/train/71,2021 or earlier,29,0,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/71.pdf
+other,en,PeerRead,acl_2017/train/759,2021 or earlier,38,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/759.pdf
+other,en,PeerRead,acl_2017/train/769,2021 or earlier,38,10,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/769.pdf
+other,en,PeerRead,acl_2017/train/818,2021 or earlier,36,5,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/818.pdf
+other,en,PeerRead,acl_2017/train/86,2021 or earlier,35,10,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/86.pdf
+other,en,PeerRead,acl_2017/train/87,2021 or earlier,34,1,https://github.com/allenai/PeerRead/blob/master/data/acl_2017/train/pdfs/87.pdf
+other,en,PeerRead,conll_2016/test/151,2021 or earlier,42,6,https://github.com/allenai/PeerRead/blob/master/data/conll_2016/test/pdfs/151.pdf
+other,en,PeerRead,conll_2016/train/66,2021 or earlier,37,7,https://github.com/allenai/PeerRead/blob/master/data/conll_2016/train/pdfs/66.pdf
+other,en,PeerRead,iclr_2017/dev/340,2021 or earlier,47,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/340.pdf
+other,en,PeerRead,iclr_2017/dev/383,2021 or earlier,39,8,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/383.pdf
+other,en,PeerRead,iclr_2017/dev/564,2021 or earlier,29,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/564.pdf
+other,en,PeerRead,iclr_2017/dev/580,2021 or earlier,37,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/580.pdf
+other,en,PeerRead,iclr_2017/dev/614,2021 or earlier,48,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/614.pdf
+other,en,PeerRead,iclr_2017/dev/684,2021 or earlier,40,6,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/dev/pdfs/684.pdf
+other,en,PeerRead,iclr_2017/test/358,2021 or earlier,38,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/358.pdf
+other,en,PeerRead,iclr_2017/test/400,2021 or earlier,52,12,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/400.pdf
+other,en,PeerRead,iclr_2017/test/444,2021 or earlier,30,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/444.pdf
+other,en,PeerRead,iclr_2017/test/460,2021 or earlier,59,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/460.pdf
+other,en,PeerRead,iclr_2017/test/482,2021 or earlier,46,4,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/482.pdf
+other,en,PeerRead,iclr_2017/test/691,2021 or earlier,25,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/691.pdf
+other,en,PeerRead,iclr_2017/test/749,2021 or earlier,39,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/749.pdf
+other,en,PeerRead,iclr_2017/test/767,2021 or earlier,32,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/767.pdf
+other,en,PeerRead,iclr_2017/test/778,2021 or earlier,36,6,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/test/pdfs/778.pdf
+other,en,PeerRead,iclr_2017/train/319,2021 or earlier,35,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/319.pdf
+other,en,PeerRead,iclr_2017/train/338,2021 or earlier,52,8,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/338.pdf
+other,en,PeerRead,iclr_2017/train/348,2021 or earlier,56,7,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/348.pdf
+other,en,PeerRead,iclr_2017/train/349,2021 or earlier,32,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/349.pdf
+other,en,PeerRead,iclr_2017/train/370,2021 or earlier,51,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/370.pdf
+other,en,PeerRead,iclr_2017/train/399,2021 or earlier,64,9,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/399.pdf
+other,en,PeerRead,iclr_2017/train/410,2021 or earlier,35,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/410.pdf
+other,en,PeerRead,iclr_2017/train/415,2021 or earlier,28,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/415.pdf
+other,en,PeerRead,iclr_2017/train/420,2021 or earlier,24,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/420.pdf
+other,en,PeerRead,iclr_2017/train/432,2021 or earlier,38,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/432.pdf
+other,en,PeerRead,iclr_2017/train/433,2021 or earlier,36,6,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/433.pdf
+other,en,PeerRead,iclr_2017/train/434,2021 or earlier,41,6,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/434.pdf
+other,en,PeerRead,iclr_2017/train/442,2021 or earlier,57,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/442.pdf
+other,en,PeerRead,iclr_2017/train/445,2021 or earlier,49,4,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/445.pdf
+other,en,PeerRead,iclr_2017/train/447,2021 or earlier,70,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/447.pdf
+other,en,PeerRead,iclr_2017/train/450,2021 or earlier,42,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/450.pdf
+other,en,PeerRead,iclr_2017/train/456,2021 or earlier,44,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/456.pdf
+other,en,PeerRead,iclr_2017/train/473,2021 or earlier,40,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/473.pdf
+other,en,PeerRead,iclr_2017/train/475,2021 or earlier,91,7,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/475.pdf
+other,en,PeerRead,iclr_2017/train/483,2021 or earlier,46,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/483.pdf
+other,en,PeerRead,iclr_2017/train/494,2021 or earlier,30,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/494.pdf
+other,en,PeerRead,iclr_2017/train/511,2021 or earlier,31,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/511.pdf
+other,en,PeerRead,iclr_2017/train/512,2021 or earlier,69,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/512.pdf
+other,en,PeerRead,iclr_2017/train/520,2021 or earlier,36,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/520.pdf
+other,en,PeerRead,iclr_2017/train/525,2021 or earlier,41,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/525.pdf
+other,en,PeerRead,iclr_2017/train/528,2021 or earlier,38,7,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/528.pdf
+other,en,PeerRead,iclr_2017/train/532,2021 or earlier,36,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/532.pdf
+other,en,PeerRead,iclr_2017/train/534,2021 or earlier,34,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/534.pdf
+other,en,PeerRead,iclr_2017/train/535,2021 or earlier,13,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/535.pdf
+other,en,PeerRead,iclr_2017/train/536,2021 or earlier,35,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/536.pdf
+other,en,PeerRead,iclr_2017/train/544,2021 or earlier,42,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/544.pdf
+other,en,PeerRead,iclr_2017/train/546,2021 or earlier,37,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/546.pdf
+other,en,PeerRead,iclr_2017/train/552,2021 or earlier,24,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/552.pdf
+other,en,PeerRead,iclr_2017/train/558,2021 or earlier,46,8,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/558.pdf
+other,en,PeerRead,iclr_2017/train/563,2021 or earlier,49,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/563.pdf
+other,en,PeerRead,iclr_2017/train/575,2021 or earlier,33,4,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/575.pdf
+other,en,PeerRead,iclr_2017/train/596,2021 or earlier,36,8,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/596.pdf
+other,en,PeerRead,iclr_2017/train/599,2021 or earlier,37,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/599.pdf
+other,en,PeerRead,iclr_2017/train/601,2021 or earlier,39,7,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/601.pdf
+other,en,PeerRead,iclr_2017/train/603,2021 or earlier,56,7,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/603.pdf
+other,en,PeerRead,iclr_2017/train/613,2021 or earlier,46,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/613.pdf
+other,en,PeerRead,iclr_2017/train/615,2021 or earlier,33,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/615.pdf
+other,en,PeerRead,iclr_2017/train/623,2021 or earlier,14,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/623.pdf
+other,en,PeerRead,iclr_2017/train/625,2021 or earlier,73,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/625.pdf
+other,en,PeerRead,iclr_2017/train/637,2021 or earlier,38,11,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/637.pdf
+other,en,PeerRead,iclr_2017/train/647,2021 or earlier,34,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/647.pdf
+other,en,PeerRead,iclr_2017/train/658,2021 or earlier,54,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/658.pdf
+other,en,PeerRead,iclr_2017/train/672,2021 or earlier,32,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/672.pdf
+other,en,PeerRead,iclr_2017/train/677,2021 or earlier,28,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/677.pdf
+other,en,PeerRead,iclr_2017/train/680,2021 or earlier,41,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/680.pdf
+other,en,PeerRead,iclr_2017/train/688,2021 or earlier,34,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/688.pdf
+other,en,PeerRead,iclr_2017/train/693,2021 or earlier,50,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/693.pdf
+other,en,PeerRead,iclr_2017/train/695,2021 or earlier,28,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/695.pdf
+other,en,PeerRead,iclr_2017/train/701,2021 or earlier,31,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/701.pdf
+other,en,PeerRead,iclr_2017/train/710,2021 or earlier,34,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/710.pdf
+other,en,PeerRead,iclr_2017/train/718,2021 or earlier,43,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/718.pdf
+other,en,PeerRead,iclr_2017/train/721,2021 or earlier,26,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/721.pdf
+other,en,PeerRead,iclr_2017/train/730,2021 or earlier,21,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/730.pdf
+other,en,PeerRead,iclr_2017/train/735,2021 or earlier,43,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/735.pdf
+other,en,PeerRead,iclr_2017/train/737,2021 or earlier,41,3,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/737.pdf
+other,en,PeerRead,iclr_2017/train/742,2021 or earlier,62,11,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/742.pdf
+other,en,PeerRead,iclr_2017/train/743,2021 or earlier,33,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/743.pdf
+other,en,PeerRead,iclr_2017/train/748,2021 or earlier,42,2,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/748.pdf
+other,en,PeerRead,iclr_2017/train/751,2021 or earlier,40,5,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/751.pdf
+other,en,PeerRead,iclr_2017/train/755,2021 or earlier,40,1,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/755.pdf
+other,en,PeerRead,iclr_2017/train/777,2021 or earlier,33,0,https://github.com/allenai/PeerRead/blob/master/data/iclr_2017/train/pdfs/777.pdf
+other,tr,DergiPark,1114732,2021 or earlier,21,1,https://dergipark.org.tr/tr/download/article-file/1114732
+other,tr,DergiPark,1116905,2021 or earlier,82,6,https://dergipark.org.tr/tr/download/article-file/1116905
+other,tr,DergiPark,1116920,2021 or earlier,116,0,https://dergipark.org.tr/tr/download/article-file/1116920
+other,tr,DergiPark,111785,2021 or earlier,16,5,https://dergipark.org.tr/tr/download/article-file/111785
+other,tr,DergiPark,1117911,2021 or earlier,120,2,https://dergipark.org.tr/tr/download/article-file/1117911
+other,tr,DergiPark,1117965,2021 or earlier,13,1,https://dergipark.org.tr/tr/download/article-file/1117965
+other,tr,DergiPark,1123136,2021 or earlier,74,1,https://dergipark.org.tr/tr/download/article-file/1123136
+other,tr,DergiPark,1128414,2021 or earlier,33,0,https://dergipark.org.tr/tr/download/article-file/1128414
+other,tr,DergiPark,1128512,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/1128512
+other,tr,DergiPark,1130098,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/1130098
+other,tr,DergiPark,1139958,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/1139958
+other,tr,DergiPark,1151290,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/1151290
+other,tr,DergiPark,115468,2021 or earlier,25,1,https://dergipark.org.tr/tr/download/article-file/115468
+other,tr,DergiPark,1173799,2021 or earlier,12,1,https://dergipark.org.tr/tr/download/article-file/1173799
+other,tr,DergiPark,1175088,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/1175088
+other,tr,DergiPark,1175091,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/1175091
+other,tr,DergiPark,118087,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/118087
+other,tr,DergiPark,118115,2021 or earlier,32,1,https://dergipark.org.tr/tr/download/article-file/118115
+other,tr,DergiPark,1199772,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/1199772
+other,tr,DergiPark,1200812,2021 or earlier,19,0,https://dergipark.org.tr/tr/download/article-file/1200812
+other,tr,DergiPark,1209503,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/1209503
+other,tr,DergiPark,1237053,2021 or earlier,30,0,https://dergipark.org.tr/tr/download/article-file/1237053
+other,tr,DergiPark,1292105,2021 or earlier,13,2,https://dergipark.org.tr/tr/download/article-file/1292105
+other,tr,DergiPark,1301960,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/1301960
+other,tr,DergiPark,1388380,2021 or earlier,35,1,https://dergipark.org.tr/tr/download/article-file/1388380
+other,tr,DergiPark,140524,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/140524
+other,tr,DergiPark,140536,2021 or earlier,8,0,https://dergipark.org.tr/tr/download/article-file/140536
+other,tr,DergiPark,1421133,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/1421133
+other,tr,DergiPark,143452,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/143452
+other,tr,DergiPark,143455,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/143455
+other,tr,DergiPark,143460,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/143460
+other,tr,DergiPark,144627,2021 or earlier,26,1,https://dergipark.org.tr/tr/download/article-file/144627
+other,tr,DergiPark,144630,2021 or earlier,53,1,https://dergipark.org.tr/tr/download/article-file/144630
+other,tr,DergiPark,144648,2021 or earlier,63,1,https://dergipark.org.tr/tr/download/article-file/144648
+other,tr,DergiPark,144651,2021 or earlier,37,0,https://dergipark.org.tr/tr/download/article-file/144651
+other,tr,DergiPark,1448744,2021 or earlier,47,0,https://dergipark.org.tr/tr/download/article-file/1448744
+other,tr,DergiPark,147365,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/147365
+other,tr,DergiPark,147366,2021 or earlier,9,0,https://dergipark.org.tr/tr/download/article-file/147366
+other,tr,DergiPark,147367,2021 or earlier,10,0,https://dergipark.org.tr/tr/download/article-file/147367
+other,tr,DergiPark,147368,2021 or earlier,11,0,https://dergipark.org.tr/tr/download/article-file/147368
+other,tr,DergiPark,1476051,2021 or earlier,24,1,https://dergipark.org.tr/tr/download/article-file/1476051
+other,tr,DergiPark,1476601,2021 or earlier,83,2,https://dergipark.org.tr/tr/download/article-file/1476601
+other,tr,DergiPark,1479757,2021 or earlier,47,3,https://dergipark.org.tr/tr/download/article-file/1479757
+other,tr,DergiPark,1479856,2021 or earlier,27,1,https://dergipark.org.tr/tr/download/article-file/1479856
+other,tr,DergiPark,1486741,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/1486741
+other,tr,DergiPark,148792,2021 or earlier,33,0,https://dergipark.org.tr/tr/download/article-file/148792
+other,tr,DergiPark,148793,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/148793
+other,tr,DergiPark,148796,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/148796
+other,tr,DergiPark,1489760,2021 or earlier,35,0,https://dergipark.org.tr/tr/download/article-file/1489760
+other,tr,DergiPark,1512445,2021 or earlier,31,1,https://dergipark.org.tr/tr/download/article-file/1512445
+other,tr,DergiPark,1522797,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/1522797
+other,tr,DergiPark,1522887,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/1522887
+other,tr,DergiPark,1534178,2021 or earlier,39,4,https://dergipark.org.tr/tr/download/article-file/1534178
+other,tr,DergiPark,1570494,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/1570494
+other,tr,DergiPark,1598197,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/1598197
+other,tr,DergiPark,1604511,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/1604511
+other,tr,DergiPark,1613303,2021 or earlier,34,0,https://dergipark.org.tr/tr/download/article-file/1613303
+other,tr,DergiPark,1669756,2021 or earlier,47,1,https://dergipark.org.tr/tr/download/article-file/1669756
+other,tr,DergiPark,1693803,2021 or earlier,16,1,https://dergipark.org.tr/tr/download/article-file/1693803
+other,tr,DergiPark,1693913,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/1693913
+other,tr,DergiPark,1731498,2021 or earlier,22,0,https://dergipark.org.tr/tr/download/article-file/1731498
+other,tr,DergiPark,1739119,2021 or earlier,26,1,https://dergipark.org.tr/tr/download/article-file/1739119
+other,tr,DergiPark,174248,2021 or earlier,63,1,https://dergipark.org.tr/tr/download/article-file/174248
+other,tr,DergiPark,1747923,2021 or earlier,28,1,https://dergipark.org.tr/tr/download/article-file/1747923
+other,tr,DergiPark,1770399,2021 or earlier,33,0,https://dergipark.org.tr/tr/download/article-file/1770399
+other,tr,DergiPark,180597,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/180597
+other,tr,DergiPark,1840883,2021 or earlier,12,1,https://dergipark.org.tr/tr/download/article-file/1840883
+other,tr,DergiPark,1884352,2021 or earlier,22,0,https://dergipark.org.tr/tr/download/article-file/1884352
+other,tr,DergiPark,201793,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/201793
+other,tr,DergiPark,201871,2021 or earlier,49,5,https://dergipark.org.tr/tr/download/article-file/201871
+other,tr,DergiPark,206280,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/206280
+other,tr,DergiPark,208121,2021 or earlier,5,0,https://dergipark.org.tr/tr/download/article-file/208121
+other,tr,DergiPark,208453,2021 or earlier,42,1,https://dergipark.org.tr/tr/download/article-file/208453
+other,tr,DergiPark,210819,2021 or earlier,61,0,https://dergipark.org.tr/tr/download/article-file/210819
+other,tr,DergiPark,210821,2021 or earlier,52,1,https://dergipark.org.tr/tr/download/article-file/210821
+other,tr,DergiPark,235106,2021 or earlier,22,1,https://dergipark.org.tr/tr/download/article-file/235106
+other,tr,DergiPark,235108,2021 or earlier,37,4,https://dergipark.org.tr/tr/download/article-file/235108
+other,tr,DergiPark,288176,2021 or earlier,34,0,https://dergipark.org.tr/tr/download/article-file/288176
+other,tr,DergiPark,288177,2021 or earlier,32,0,https://dergipark.org.tr/tr/download/article-file/288177
+other,tr,DergiPark,288181,2021 or earlier,50,3,https://dergipark.org.tr/tr/download/article-file/288181
+other,tr,DergiPark,355550,2021 or earlier,54,3,https://dergipark.org.tr/tr/download/article-file/355550
+other,tr,DergiPark,356390,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/356390
+other,tr,DergiPark,395153,2021 or earlier,27,0,https://dergipark.org.tr/tr/download/article-file/395153
+other,tr,DergiPark,429120,2021 or earlier,18,0,https://dergipark.org.tr/tr/download/article-file/429120
+other,tr,DergiPark,442896,2021 or earlier,25,0,https://dergipark.org.tr/tr/download/article-file/442896
+other,tr,DergiPark,442903,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/442903
+other,tr,DergiPark,470189,2021 or earlier,20,1,https://dergipark.org.tr/tr/download/article-file/470189
+other,tr,DergiPark,497328,2021 or earlier,22,1,https://dergipark.org.tr/tr/download/article-file/497328
+other,tr,DergiPark,514071,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/514071
+other,tr,DergiPark,514072,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/514072
+other,tr,DergiPark,514075,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/514075
+other,tr,DergiPark,522703,2021 or earlier,28,1,https://dergipark.org.tr/tr/download/article-file/522703
+other,tr,DergiPark,525937,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/525937
+other,tr,DergiPark,525987,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/525987
+other,tr,DergiPark,525992,2021 or earlier,35,0,https://dergipark.org.tr/tr/download/article-file/525992
+other,tr,DergiPark,525995,2021 or earlier,12,1,https://dergipark.org.tr/tr/download/article-file/525995
+other,tr,DergiPark,529739,2021 or earlier,40,0,https://dergipark.org.tr/tr/download/article-file/529739
+other,tr,DergiPark,529745,2021 or earlier,24,1,https://dergipark.org.tr/tr/download/article-file/529745
+other,tr,DergiPark,529790,2021 or earlier,45,2,https://dergipark.org.tr/tr/download/article-file/529790
+other,tr,DergiPark,530052,2021 or earlier,31,2,https://dergipark.org.tr/tr/download/article-file/530052
+other,tr,DergiPark,530084,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/530084
+other,tr,DergiPark,530190,2021 or earlier,16,0,https://dergipark.org.tr/tr/download/article-file/530190
+other,tr,DergiPark,530224,2021 or earlier,52,0,https://dergipark.org.tr/tr/download/article-file/530224
+other,tr,DergiPark,536216,2021 or earlier,8,0,https://dergipark.org.tr/tr/download/article-file/536216
+other,tr,DergiPark,543197,2021 or earlier,19,5,https://dergipark.org.tr/tr/download/article-file/543197
+other,tr,DergiPark,543200,2021 or earlier,53,2,https://dergipark.org.tr/tr/download/article-file/543200
+other,tr,DergiPark,563447,2021 or earlier,32,2,https://dergipark.org.tr/tr/download/article-file/563447
+other,tr,DergiPark,563473,2021 or earlier,21,0,https://dergipark.org.tr/tr/download/article-file/563473
+other,tr,DergiPark,563495,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/563495
+other,tr,DergiPark,568012,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/568012
+other,tr,DergiPark,568018,2021 or earlier,54,3,https://dergipark.org.tr/tr/download/article-file/568018
+other,tr,DergiPark,568019,2021 or earlier,48,0,https://dergipark.org.tr/tr/download/article-file/568019
+other,tr,DergiPark,568027,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/568027
+other,tr,DergiPark,568049,2021 or earlier,24,0,https://dergipark.org.tr/tr/download/article-file/568049
+other,tr,DergiPark,568053,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/568053
+other,tr,DergiPark,568074,2021 or earlier,35,1,https://dergipark.org.tr/tr/download/article-file/568074
+other,tr,DergiPark,584756,2021 or earlier,41,3,https://dergipark.org.tr/tr/download/article-file/584756
+other,tr,DergiPark,615321,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/615321
+other,tr,DergiPark,618213,2021 or earlier,12,0,https://dergipark.org.tr/tr/download/article-file/618213
+other,tr,DergiPark,618399,2021 or earlier,45,1,https://dergipark.org.tr/tr/download/article-file/618399
+other,tr,DergiPark,619465,2021 or earlier,26,1,https://dergipark.org.tr/tr/download/article-file/619465
+other,tr,DergiPark,619729,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/619729
+other,tr,DergiPark,619740,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/619740
+other,tr,DergiPark,619770,2021 or earlier,41,0,https://dergipark.org.tr/tr/download/article-file/619770
+other,tr,DergiPark,619774,2021 or earlier,29,1,https://dergipark.org.tr/tr/download/article-file/619774
+other,tr,DergiPark,631432,2021 or earlier,35,1,https://dergipark.org.tr/tr/download/article-file/631432
+other,tr,DergiPark,631802,2021 or earlier,27,5,https://dergipark.org.tr/tr/download/article-file/631802
+other,tr,DergiPark,631817,2021 or earlier,28,0,https://dergipark.org.tr/tr/download/article-file/631817
+other,tr,DergiPark,635311,2021 or earlier,17,0,https://dergipark.org.tr/tr/download/article-file/635311
+other,tr,DergiPark,694728,2021 or earlier,30,2,https://dergipark.org.tr/tr/download/article-file/694728
+other,tr,DergiPark,694750,2021 or earlier,27,3,https://dergipark.org.tr/tr/download/article-file/694750
+other,tr,DergiPark,694785,2021 or earlier,32,4,https://dergipark.org.tr/tr/download/article-file/694785
+other,tr,DergiPark,701084,2021 or earlier,26,0,https://dergipark.org.tr/tr/download/article-file/701084
+other,tr,DergiPark,701088,2021 or earlier,86,0,https://dergipark.org.tr/tr/download/article-file/701088
+other,tr,DergiPark,760332,2021 or earlier,29,0,https://dergipark.org.tr/tr/download/article-file/760332
+other,tr,DergiPark,765583,2021 or earlier,19,0,https://dergipark.org.tr/tr/download/article-file/765583
+other,tr,DergiPark,828588,2021 or earlier,17,1,https://dergipark.org.tr/tr/download/article-file/828588
+other,tr,DergiPark,828688,2021 or earlier,20,0,https://dergipark.org.tr/tr/download/article-file/828688
+other,tr,DergiPark,828692,2021 or earlier,41,1,https://dergipark.org.tr/tr/download/article-file/828692
+other,tr,DergiPark,830707,2021 or earlier,23,0,https://dergipark.org.tr/tr/download/article-file/830707
+other,tr,DergiPark,830721,2021 or earlier,35,1,https://dergipark.org.tr/tr/download/article-file/830721
+other,tr,DergiPark,848607,2021 or earlier,6,0,https://dergipark.org.tr/tr/download/article-file/848607
+other,tr,DergiPark,864311,2021 or earlier,13,0,https://dergipark.org.tr/tr/download/article-file/864311
+other,tr,DergiPark,882534,2021 or earlier,18,1,https://dergipark.org.tr/tr/download/article-file/882534
+other,tr,DergiPark,912009,2021 or earlier,48,0,https://dergipark.org.tr/tr/download/article-file/912009
+other,tr,DergiPark,916488,2021 or earlier,35,3,https://dergipark.org.tr/tr/download/article-file/916488
+other,tr,DergiPark,916494,2021 or earlier,20,2,https://dergipark.org.tr/tr/download/article-file/916494
+other,tr,DergiPark,916504,2021 or earlier,33,2,https://dergipark.org.tr/tr/download/article-file/916504
+other,tr,DergiPark,918818,2021 or earlier,14,0,https://dergipark.org.tr/tr/download/article-file/918818
+other,tr,DergiPark,988243,2021 or earlier,15,0,https://dergipark.org.tr/tr/download/article-file/988243

@@ -13,10 +13,16 @@ cp -r $N/pdfjs-dist/cmaps $N/pdfjs-dist/standard_fonts "$O/lib/"
 for x in "literata lit" "hanken-grotesk han"; do set -- $x; cp $F/$1/files/$1-latin-wght-normal.woff2 "$O/lib/$2.woff2"; cp $F/$1/files/$1-latin-ext-wght-normal.woff2 "$O/lib/$2-ext.woff2"; done
 for p in onnxruntime-web @huggingface/tokenizers pdfjs-dist mammoth @fontsource-variable/literata @fontsource-variable/hanken-grotesk; do f=$(ls $N/$p/LICENSE* 2>/dev/null | head -1); [ -z "$f" ] || cp "$f" "$O/lib/licences/$(basename $p).txt"; done
 
+# Mammoth contains other libraries, whose licence texts are collected in one file
+for p in @xmldom/xmldom base64-js dingbat-to-unicode isarray jszip lie immediate pako readable-stream core-util-is inherits process-nextick-args safe-buffer string_decoder util-deprecate setimmediate lop option underscore xmlbuilder; do
+  f=$(ls $N/$p/LICENSE* $N/$p/license* 2>/dev/null | head -1); printf '=== %s %s (%s)\n\n' "$p" "$(node -p "require('./$N/$p/package.json').version")" "$(node -p "require('./$N/$p/package.json').license")"; [ -z "$f" ] || cat "$f"; echo
+done > "$O/lib/licences/mammoth-libraries.txt"
+printf '=== buffer (MIT), Copyright (c) Feross Aboukhadijeh, and other contributors\n\n=== ieee754 (BSD-3-Clause), Copyright (c) 2008, Fair Oaks Labs, Inc.\n' >> "$O/lib/licences/mammoth-libraries.txt"
+
 # the page itself
 cp app/{index.html,app.js,dil.js,olcum.js,extract.js,engine.js,sw.js,model.json} "$O/"; cp THIRD_PARTY.md "$O/third-party.txt"; cp LICENSE "$O/licence.txt"; [ ! -f assets/preview.png ] || cp assets/preview.png "$O/"
 # every file is requested with the version of this build, so that a cached old file never meets a new one
-V=$(cat app/*.js app/index.html app/model.json | sha256sum | cut -c1-8); sed -i -E "s#from '\./([a-z]+)\.js'#from './\1.js?v=$V'#g; s#fetch\('model\.json'\)#fetch('model.json?v=$V')#; s#'lib/(worker|worker-gpu)\.js'#'lib/\1.js?v=$V'#g" "$O/app.js" "$O/olcum.js"; sed -i "s#src=\"app\.js\"#src=\"app.js?v=$V\"#" "$O/index.html"
+node version.mjs "$O"
 
 if [ -d app/model ]; then rm -rf "$O/model"; cp -r app/model "$O/model"; fi
 touch "$O/.nojekyll"; du -sh "$O"

@@ -13,7 +13,7 @@ These are the scripts behind the numbers in the README and on the "Accuracy" tab
 | Section marks | `bolum.py`, `bol4.py` |
 | Sentence layer and percentage | `cumle_girdi.py`, `cumle.py` |
 | Decision rules | `kural.py`, the same rules as in `app/engine.js` |
-| Comparisons | `kiyas.py` (GPTZero and ZeroGPT on the same abstracts), `sinav7.py` (test-only benchmarks) |
+| Comparisons | `kiyas.py` (GPTZero and ZeroGPT on the same abstracts), `sinav7.py` (test-only benchmarks), `base_model.py` (the original network without the added layer), `wiki_old.py` (Turkish Wikipedia from before ChatGPT) |
 | Checks | `parity.py` (browser against full precision), `ortak.py` (shared text between training and test), `kal.py`, `glitch.py` |
 
 ## How the measurements work
@@ -23,6 +23,20 @@ These are the scripts behind the numbers in the README and on the "Accuracy" tab
 - **Unknown AI family.** All texts by one family, for example Claude, are left out in all three languages.
 - **Real articles.** Complete articles from before ChatGPT are read from start to finish, exactly as the page does it. They are not used for training. Articles that share text with the training set are removed.
 - **Test-only sets** are never used for training or for choosing settings.
+- **What is left out.** AI texts by GPT-3.5 and other models of its time are used for training but not counted in the share of AI text found (`MODERN` in `final.py`).
+
+## Test sets
+
+The scripts read these files. Some were put together with one-off scripts that are not included, so here is what they contain.
+
+| File | Contents |
+|---|---|
+| `docs4.json` | The 319 complete articles from before ChatGPT (set `main` in [articles.csv](articles.csv)) and 36 from 2024 and later, drawn at random (`docs3.py`; the computer science papers in the same way). Articles that share text with the training set were removed (`ortak.py`) |
+| `kal.json`, `kal_en.json` | The 566 documents of the set `other` in [articles.csv](articles.csv) (`kal.py`) |
+| `taze.json` | Abstracts from DergiPark up to 2025 with at least 60 words, and paragraphs from German open-access books, journals and Wikiversity. At most 2% of their eight-word sequences occur in the training texts |
+| `bag.json` | 40 paragraphs by Claude Opus 5.6, written to other prompts than the training texts |
+| `bench4.json` | All 312 English and German texts of the WasItAIGenerated benchmark whose wording is public and for which it gives verdicts by GPTZero, Pangram and ZeroGPT |
+| `wiki_eski.json` | 290 paragraphs of Turkish Wikipedia from `google/wiki40b` (`wiki_old.py`) |
 
 ## Rebuilding
 

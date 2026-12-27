@@ -1,6 +1,6 @@
 {
   "name": "local-ai-detector",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Finds AI-written passages in English, Turkish and German academic text, entirely in the browser.",
   "license": "MIT",
@@ -29,7 +29,7 @@
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^6.0.0",
     "@fontsource-variable/literata": "^6.0.0",
-    "@huggingface/transformers": "^4.3.2",
+    "@huggingface/tokenizers": "^0.2.0",
     "esbuild": "^0.28.2",
     "mammoth": "^1.13.1",
     "onnxruntime-web": "^1.31.1",
