@@ -1,0 +1,39 @@
+{
+  "name": "local-ai-detector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds AI-written passages in English, Turkish and German academic text, entirely in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://yalinmertdurmaz.github.io/local-ai-detector/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YalinMertDurmaz/local-ai-detector.git"
+  },
+  "keywords": [
+    "ai-detector",
+    "ai-text-detection",
+    "academic-writing",
+    "turkish",
+    "german",
+    "browser",
+    "privacy",
+    "webgpu",
+    "onnxruntime-web"
+  ],
+  "scripts": {
+    "build": "bash build.sh",
+    "start": "python3 -m http.server --directory docs 8000",
+    "test": "bash tests/run.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.0",
+    "@fontsource-variable/literata": "^6.0.0",
+    "@huggingface/transformers": "^4.3.2",
+    "esbuild": "^0.28.2",
+    "mammoth": "^1.13.1",
+    "onnxruntime-web": "^1.31.1",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1"
+  }
+}

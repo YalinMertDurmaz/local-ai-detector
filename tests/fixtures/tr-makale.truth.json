@@ -1,0 +1,41 @@
+{
+"body": [
+"Bu çalışmada yarı kurak bir ilde kurulan üç yağmur bahçesinin iki yıllık başarımı incelenmiştir. Farklı kum oranlarına sahip parsellerde giren ve çıkan su miktarları ile toprak nemi sürekli ölçülmüştür. Yüzde kırk beş kum içeren karışım, gelen suyun yaklaşık üçte ikisini tutarak en dengeli sonucu vermiştir. Bulgular, nemli bölgeler için önerilen oranların yarı kurak koşullara doğrudan taşınmaması gerektiğini göstermektedir.",
+"Kentsel alanlarda yağmur suyunun yerinde tutulması, hem taşkın riskini azaltan hem de şebeke üzerindeki yükü hafifleten bir yaklaşım olarak giderek daha fazla ilgi görmektedir. Geçirimsiz yüzeylerin artması, suyun toprağa sızmasını engellemekte ve kısa süreli ama şiddetli yağışlarda yüzeysel akışı büyütmektedir. Bu durum özellikle eski yerleşim bölgelerinde altyapının yetersiz kalmasına yol açmaktadır.",
+"Yağmur bahçeleri bu soruna düşük maliyetli bir çözüm sunar. Bitki ve toprak katmanlarından oluşan bu alanlar suyu birkaç saat boyunca tutar, bir bölümünü buharlaştırır, kalanını ise süzerek yer altına iletir. Ancak yerel toprak koşullarına göre tasarım yapılmadığında beklenen verim elde edilememektedir.",
+"Geliştirilen tasarım ölçütlerinin çoğu nemli ve ılıman iklimlerde yapılan çalışmalara dayanmaktadır. Kabul edilen değerlerin yarı kurak bölgelerde aynen kullanılması, bitki kaybına ve tıkanıklığa neden olabilmektedir. Bu çalışmanın amacı, yarı kurak bir ilde kurulan üç deneme parselinin iki yıllık başarımını değerlendirmek ve toprak karışımı için uygun oranları belirlemektir.",
+"Deneme parselleri üniversite yerleşkesinin otopark çıkışında kurulmuş, her biri on iki metrekare olacak biçimde düzenlenmiştir. Parsellerde sırasıyla yüzde otuz, kırk beş ve altmış oranında kum içeren karışımlar kullanılmıştır. Bitki olarak bölgede doğal yayılış gösteren dört tür seçilmiştir.",
+"Yağış miktarı devrilmeli kova tipi bir ölçer ile, giren ve çıkan su ise üçgen savaklar yardımıyla izlenmiştir. Ölçümler beş dakikalık aralıklarla kaydedilmiş, bakım günleri çözümleme dışında bırakılmıştır. Toprak nemi üç derinlikte ölçülmüştür.",
+"Şekil 1’de görüldüğü gibi, kum oranı arttıkça süzülme hızı yükselmiş, buna karşılık bitki örtüsü zayıflamıştır. En dengeli sonuç yüzde kırk beş kum içeren parselde elde edilmiştir. Bu parsel iki yıl boyunca gelen suyun yaklaşık üçte ikisini tutmuştur.",
+"Tablo 1 incelendiğinde, ilk yıl ile ikinci yıl arasındaki farkın bütün parsellerde sınırlı kaldığı anlaşılmaktadır. Yalnızca kum oranı en düşük olan parselde süzülme hızı belirgin biçimde azalmıştır. Bunun başlıca nedeni, ince tanelerin yüzeyde birikerek geçirgenliği düşürmesidir.",
+"Elde edilen bulgular, nemli bölgeler için önerilen karışım oranlarının doğrudan aktarılmaması gerektiğini göstermektedir. Yarı kurak koşullarda kum oranının orta düzeyde tutulması, hem bitkilerin yaz aylarını atlatmasını hem de sağanak yağışların karşılanmasını kolaylaştırmaktadır.",
+"Çalışmanın bazı sınırlılıkları bulunmaktadır. Parseller tek bir toprak türü üzerinde kurulmuş, kış aylarında tuzlama yapılan yollar değerlendirmeye alınmamıştır. Bu nedenle sonuçların başka illerde sınanması gerekmektedir.",
+"Sonuç olarak yağmur bahçeleri, uygun toprak karışımı seçildiğinde yarı kurak illerde de iş görmektedir. Belediyelerin yeni otopark ve meydan düzenlemelerinde bu alanlara yer vermesi, bakım planının da baştan hazırlanması önerilmektedir."
+],
+"junk": [
+"Yarı Kurak Bir İlde Yağmur Bahçelerinin Başarımı",
+"Ayşe Örnek, Mehmet Deneme",
+"Örnek Üniversitesi, Mühendislik Fakültesi, Çevre Mühendisliği Bölümü, Isparta, Türkiye, ornek@example.edu.tr",
+"MAKALE BİLGİSİ",
+"Geliş: 12.03.2020",
+"Kabul: 04.06.2020",
+"Anahtar Kelimeler:",
+"yağmur bahçesi, süzülme, yarı kurak iklim",
+"1. GİRİŞ (INTRODUCTION)",
+"2. MATERYAL ve YÖNTEM",
+"3. BULGULAR",
+"Şekil 1. Parsellerde süzülme hızının aylara göre değişimi",
+"Tablo 1. Yıllara göre tutulan su oranı (%)",
+"Parsel 2018 2019",
+"Kum %30 58,1 49,7",
+"Kum %45 67,4 65,9",
+"Kum %60 61,0 60,2",
+"4. TARTIŞMA ve SONUÇ",
+"KAYNAKLAR (REFERENCES)",
+"1. Demir A, Kaya B. Kentsel yağmur suyu yönetimi. Su ve Çevre Dergisi 2015; 8(2): 101-112.",
+"2. Hill J, Moss R. Rain gardens in dry climates. Journal of Urban Water 2012; 5(1): 33-41.",
+"3. Yılmaz C. Toprak karışımlarının geçirgenliği. Teknik Dergi 2017; 28(4): 77-90.",
+"4. Stone P, Reed L, Lake T. Sand ratio and infiltration. Water Notes 2019; 14(6): 210-219.",
+"5. Akın D, Öz E. Yarı kurak bölgelerde bitki seçimi. Peyzaj Araştırmaları 2016; 3(1): 12-25."
+]
+}
